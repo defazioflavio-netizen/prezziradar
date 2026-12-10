@@ -28,7 +28,7 @@ jobs:
 
       - name: Cerca offerte e aggiorna il canale Telegram
         env:
-          KEEPA_KEY: ${{ secrets.KEEPA_KEY }}
+          KEEPA_KEY: ${{ secrets.KEEPA_KEY || secrets.KEPA_KEY }}
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CANALE: ${{ secrets.TELEGRAM_CANALE }}
         run: python -m motore.main
