@@ -51,7 +51,7 @@ MAX_OFFERTE_PER_SEZIONE = 200
 
 # --- Pampling ---------------------------------------------------------------
 PAMPLING_CODICE = "FLAVIODEE"
-PAMPLING_SITO = "https://partner.pampl.ing/?c=43%3AFLAVIODEE"   # link affiliato
+PAMPLING_SITO = "https://www.pampling.com/"   # il guadagno arriva dal codice FLAVIODEE
 PAMPLING_FRASE = "Usa il codice sconto FLAVIODEE e ricevi un paio di calzini in omaggio con ogni ordine!"
 # Pagine Pampling da leggere per trovare prodotti e offerte (puoi aggiungerne)
 PAMPLING_PAGINE = [
