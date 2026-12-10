@@ -18,7 +18,12 @@ KEEPA_DOMINIO = 8                 # 8 = amazon.it
 
 # Filtri qualità offerte
 VOTO_MINIMO = 4.0                 # stelle minime
-RECENSIONI_MINIME = 20            # numero minimo di recensioni
+RECENSIONI_MINIME = 100           # numero minimo di recensioni
+RECENSIONI_ERRORE = 300           # recensioni minime per segnalare un "errore di prezzo"
+# categorie Amazon da ignorare (libri, digitale, ricambi industriali...)
+CATEGORIE_ESCLUSE = ("libri", "kindle", "cd e vinili", "film e tv", "musica digitale", "skill alexa",
+                     "prime video", "app e giochi", "buoni regalo", "software", "commercio, industria",
+                     "altro", "handmade")
 SCONTO_MINIMO = 20                # % minima rispetto alla media degli ultimi 90 giorni
 PREZZO_MIN_EURO = 5
 PREZZO_MAX_EURO = 3000

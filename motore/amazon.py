@@ -34,6 +34,8 @@ def _root_per_sezione(keepa, stato):
             print(f"[amazon] categorie non disponibili: {e}")
     gruppi = {}
     for cid, nome in stato["categorie_root"].items():
+        if any(x in nome.lower() for x in config.CATEGORIE_ESCLUSE):
+            continue
         gruppi.setdefault(sezione_da_nome_categoria(nome), []).append(int(cid))
     return gruppi
 
@@ -52,7 +54,7 @@ def _selezione(categorie=None, pagina=0):
         "isRangeEnabled": True,
         "filterErotic": True,
         "singleVariation": True,
-        "sortType": 4,                       # ordina per % di sconto
+        "sortType": 3,                       # ordina per popolarità (classifica vendite)
     }
     if categorie:
         sel["includeCategories"] = categorie[:50]
@@ -152,7 +154,8 @@ def arricchisci_e_salva(keepa, stato, nuovi):
             "sezione": sezione_da_nome_categoria(albero[0] if albero else ""),
             "tipo": albero[1] if len(albero) > 1 else "Altro",
             "dettaglio": albero[-1] if len(albero) > 2 else "",
-            "minimo": minimo, "errore": c["sconto"] >= config.SOGLIA_ERRORE_PREZZO and minimo,
+            "minimo": minimo, "errore": (c["sconto"] >= config.SOGLIA_ERRORE_PREZZO and minimo
+                        and (c.get("recensioni") or 0) >= config.RECENSIONI_ERRORE),
             "lampo": c["lampo"], "campagne": campagne,
             "link": link_affiliato(asin), "stato": "attiva",
             "trovata": archivio.iso(ora), "controllata": archivio.iso(ora),

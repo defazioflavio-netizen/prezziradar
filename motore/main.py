@@ -28,7 +28,10 @@ def main():
         print(f"[keepa] token rimasti: {keepa.token_rimasti}")
         if tg and in_orario:
             # prima gli errori di prezzo e i minimi, poi lo sconto più alto
-            aggiunte.sort(key=lambda o: (o["errore"], o["minimo"], o["sconto"]), reverse=True)
+            # punteggio: sconto pesato sulla popolarità (n. recensioni)
+            import math
+            aggiunte.sort(key=lambda o: (o["errore"], o["sconto"] * math.log10(10 + (o.get("recensioni") or 0))
+                                         + (15 if o["minimo"] else 0)), reverse=True)
             for o in aggiunte[:config.TELEGRAM_MAX_PER_ORA]:
                 telegram.pubblica_offerta(o)
     else:
