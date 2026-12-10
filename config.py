@@ -37,7 +37,7 @@ TELEGRAM_ORA_FINE = 23
 PAMPLING_ORE_POST = [10, 19]      # orari (Italia) del promemoria codice Pampling
 
 # --- Canale Harry Potter (Radar Magico) -------------------------------------
-HP_CANALE = "@radrmagico"         # link pubblico del canale HP
+HP_CANALE = "@radarmagico"         # link pubblico del canale HP
 HP_ATTIVO = True
 HP_RICERCHE = ["harry potter", "hogwarts", "grifondoro", "serpeverde", "corvonero", "tassorosso"]
 HP_SCONTO_MINIMO = 15
