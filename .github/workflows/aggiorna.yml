@@ -1,9 +1,7 @@
 name: Aggiorna offerte
 
 on:
-  schedule:
-    - cron: "7 * * * *"      # ogni ora (riserva: il timer principale è cron-job.org)
-  workflow_dispatch:          # avvio manuale o dal timer esterno
+  workflow_dispatch:          # avviato ogni ora da cron-job.org (o a mano)
 
 concurrency:
   group: aggiorna
