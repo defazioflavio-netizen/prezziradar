@@ -39,9 +39,14 @@ def main():
             nuovi_hp = amazon.cerca_nuove(keepa, stato, canale="hp")
             aggiunte_hp = amazon.arricchisci_e_salva(keepa, stato, nuovi_hp, canale="hp")
             if tg and in_orario:
-                aggiunte_hp.sort(key=lambda o: o["sconto"] * math.log10(10 + (o.get("recensioni") or 0)), reverse=True)
-                for o in aggiunte_hp[:config.HP_MAX_PER_ORA]:
-                    telegram.pubblica_offerta(o)
+                # pubblica le migliori offerte HP attive non ancora uscite sul canale
+                coda = [o for o in stato["offerte"].values()
+                        if o.get("canale") == "hp" and o["stato"] == "attiva" and not o.get("tg")
+                        and not o.get("scartata")]
+                coda.sort(key=lambda o: o["sconto"] * math.log10(10 + (o.get("recensioni") or 0)), reverse=True)
+                for o in coda[:config.HP_MAX_PER_ORA]:
+                    if not telegram.pubblica_offerta(o):
+                        break
     else:
         print("[main] KEEPA_KEY mancante: salto Amazon")
 

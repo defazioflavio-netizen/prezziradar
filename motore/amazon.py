@@ -173,6 +173,11 @@ def arricchisci_e_salva(keepa, stato, nuovi, canale="gen"):
         }
         if not offerta["titolo"]:
             continue
+        if canale == "hp":
+            tl = offerta["titolo"].lower()
+            if not any(k in tl for k in config.HP_RICERCHE) or any(
+                    x in offerta["titolo"] for x in ("(ES)", "(DE)", "(FR)", "(UK)", "Edición", "Ausgabe")):
+                continue
         stato["offerte"][offerta["id"]] = offerta
         aggiunte.append(offerta)
     print(f"[amazon] nuove offerte salvate: {len(aggiunte)}")
