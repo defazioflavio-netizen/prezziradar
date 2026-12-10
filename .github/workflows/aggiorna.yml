@@ -1,0 +1,43 @@
+name: Aggiorna offerte
+
+on:
+  schedule:
+    - cron: "7 * * * *"      # ogni ora (riserva: il timer principale è cron-job.org)
+  workflow_dispatch:          # avvio manuale o dal timer esterno
+
+concurrency:
+  group: aggiorna
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  aggiorna:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Installa dipendenze
+        run: pip install -r requirements.txt
+
+      - name: Cerca offerte e aggiorna il canale Telegram
+        env:
+          KEEPA_KEY: ${{ secrets.KEEPA_KEY }}
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CANALE: ${{ secrets.TELEGRAM_CANALE }}
+        run: python -m motore.main
+
+      - name: Salva l'archivio delle offerte
+        run: |
+          git config user.name "prezziradar-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add dati/stato.json
+          git diff --staged --quiet && exit 0
+          git commit -m "Aggiornamento offerte [skip ci]"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done

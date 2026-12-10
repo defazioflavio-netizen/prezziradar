@@ -1,0 +1,10 @@
+CREATE TABLE IF NOT EXISTS recensioni (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  nome TEXT NOT NULL,
+  voto INTEGER NOT NULL,
+  testo TEXT NOT NULL,
+  stato TEXT NOT NULL DEFAULT 'attesa',
+  ip_hash TEXT,
+  creata TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP
+);
+CREATE INDEX IF NOT EXISTS idx_rec_stato ON recensioni (stato, creata);
