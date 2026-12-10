@@ -1,11 +1,13 @@
 """Pubblicazione sul canale Telegram."""
 import html
+import json
 import os
 import time
 
 import requests
 
 import config
+from . import grafica
 from .archivio import adesso_roma
 
 TOKEN = os.environ.get("TELEGRAM_TOKEN", "")
@@ -21,10 +23,19 @@ def euro(cent):
     return f"{cent / 100:,.2f} €".replace(",", "X").replace(".", ",").replace("X", ".")
 
 
-def _chiama(metodo, dati):
+def _chiama(metodo, dati, file=None):
     for _ in range(3):
-        r = requests.post(f"{API}/{metodo}", json=dati, timeout=30)
-        j = r.json()
+        try:
+            if file:
+                campi = {k: (json.dumps(v) if isinstance(v, (dict, list)) else v) for k, v in dati.items()}
+                r = requests.post(f"{API}/{metodo}", data=campi, files=file, timeout=60)
+            else:
+                r = requests.post(f"{API}/{metodo}", json=dati, timeout=30)
+            j = r.json()
+        except Exception as e:
+            print(f"[telegram] {metodo} eccezione: {e}")
+            time.sleep(3)
+            continue
         if j.get("ok"):
             return j["result"]
         attesa = (j.get("parameters") or {}).get("retry_after")
@@ -36,6 +47,11 @@ def _chiama(metodo, dati):
     return None
 
 
+def _bottone(o):
+    testo = "🛒 Acquista ora su Amazon" if o["fonte"] == "amazon" else "👕 Vai su Pampling"
+    return {"inline_keyboard": [[{"text": testo, "url": o["link"]}]]}
+
+
 def _hashtag(o):
     titolo = config.SEZIONI.get(o["sezione"], ("Offerte",))[0].split(" ")[0]
     return "#" + "".join(ch for ch in titolo if ch.isalnum())
@@ -44,25 +60,26 @@ def _hashtag(o):
 def testo_offerta(o, terminata=False):
     t = html.escape(o["titolo"][:180])
     if terminata:
-        return (f"❌ <b>OFFERTA TERMINATA!</b>\n\n<s>{t}</s>\n"
-                f"<s>{euro(o['prezzo'])}</s>" if o.get("prezzo", -1) > 0 else
-                f"❌ <b>OFFERTA TERMINATA!</b>\n\n<s>{t}</s>")
+        prezzo = f"\n<s>{euro(o['prezzo'])}</s>" if o.get("prezzo", -1) > 0 else ""
+        return f"❌ <b>OFFERTA TERMINATA!</b>\n\n<s>{t}</s>{prezzo}"
     righe = []
     if o.get("errore"):
         righe.append("🚨 <b>POSSIBILE ERRORE DI PREZZO</b> — corri!")
+    elif o.get("minimo"):
+        righe.append("📉 <b>MINIMO DEGLI ULTIMI 90 GIORNI</b>")
     elif o.get("lampo"):
         righe.append("⚡ <b>OFFERTA LAMPO</b>")
     else:
         righe.append("🔥 <b>OFFERTA</b>")
     righe.append(f"\n<b>{t}</b>\n")
+    link = html.escape(o["link"], quote=True)
     if o["fonte"] == "amazon":
-        righe.append(f"💶 <b>{euro(o['prezzo'])}</b>  (media 90 gg {euro(o['prezzo_rif'])}, <b>-{o['sconto']}%</b>)")
-        if o.get("minimo"):
-            righe.append("📉 Prezzo più basso degli ultimi 90 giorni")
+        rif = f" invece di <s>{euro(o['prezzo_rif'])}</s>" if o.get("prezzo_rif", 0) > o["prezzo"] else ""
+        righe.append(f"💶 <b>{euro(o['prezzo'])}</b>{rif}  <b>(-{o['sconto']}%)</b>")
         if o.get("voto"):
-            rec = f" ({o['recensioni']} recensioni)" if o.get("recensioni") else ""
+            rec = f" ({o['recensioni']:,} recensioni)".replace(",", ".") if o.get("recensioni") else ""
             righe.append(f"⭐ {str(o['voto']).replace('.', ',')}/5{rec}")
-        righe.append(f"\n👉 {o['link']}")
+        righe.append(f'\n🛒 <a href="{link}"><b>Acquista ora su Amazon</b></a>')
         righe.append(f"\n{_hashtag(o)} #Amazon")
         righe.append("<i>Prezzo rilevato alle " + adesso_roma().strftime("%H:%M") + ", può cambiare. Link affiliato.</i>")
     else:
@@ -71,20 +88,25 @@ def testo_offerta(o, terminata=False):
         if o.get("descrizione"):
             righe.append(html.escape(o["descrizione"]))
         righe.append(f"\n🧦 {html.escape(config.PAMPLING_FRASE)}")
-        righe.append(f"\n👉 {o['link']}\n\n#Pampling")
+        righe.append(f'\n👕 <a href="{link}"><b>Vai su Pampling</b></a>\n\n#Pampling')
     return "\n".join(righe)
 
 
 def pubblica_offerta(o):
     testo = testo_offerta(o)
-    if o.get("immagine"):
-        r = _chiama("sendPhoto", {"chat_id": CANALE, "photo": o["immagine"], "caption": testo[:1024],
-                                  "parse_mode": "HTML"})
+    try:
+        foto = grafica.crea(o)
+    except Exception as e:
+        print(f"[grafica] errore: {e}")
+        foto = None
+    if foto:
+        r = _chiama("sendPhoto", {"chat_id": CANALE, "caption": testo[:1024], "parse_mode": "HTML",
+                                  "reply_markup": _bottone(o)}, file={"photo": ("offerta.jpg", foto, "image/jpeg")})
         if r:
-            o["tg"] = {"id": r["message_id"], "foto": True}
+            o["tg"] = {"id": r["message_id"], "foto": True, "grafica": True}
             return True
     r = _chiama("sendMessage", {"chat_id": CANALE, "text": testo, "parse_mode": "HTML",
-                                "disable_web_page_preview": False})
+                                "reply_markup": _bottone(o), "disable_web_page_preview": True})
     if r:
         o["tg"] = {"id": r["message_id"], "foto": False}
         return True
@@ -96,12 +118,23 @@ def segna_terminata(o):
     if not tg:
         return
     testo = testo_offerta(o, terminata=True)
+    vuoto = {"inline_keyboard": []}
+    if tg.get("grafica"):
+        try:
+            foto = grafica.crea(o, terminata=True)
+            media = {"type": "photo", "media": "attach://foto", "caption": testo, "parse_mode": "HTML"}
+            if _chiama("editMessageMedia", {"chat_id": CANALE, "message_id": tg["id"], "media": media,
+                                            "reply_markup": vuoto},
+                       file={"foto": ("terminata.jpg", foto, "image/jpeg")}):
+                return
+        except Exception as e:
+            print(f"[grafica] terminata errore: {e}")
     if tg.get("foto"):
         _chiama("editMessageCaption", {"chat_id": CANALE, "message_id": tg["id"], "caption": testo,
-                                       "parse_mode": "HTML"})
+                                       "parse_mode": "HTML", "reply_markup": vuoto})
     else:
         _chiama("editMessageText", {"chat_id": CANALE, "message_id": tg["id"], "text": testo,
-                                    "parse_mode": "HTML", "disable_web_page_preview": True})
+                                    "parse_mode": "HTML", "disable_web_page_preview": True, "reply_markup": vuoto})
 
 
 def promemoria_pampling(offerte_pampling):
@@ -119,5 +152,5 @@ def promemoria_pampling(offerte_pampling):
         righe.append("\n👕 <b>In evidenza:</b>")
         for p in prodotti:
             righe.append(f"• {html.escape(p['titolo'][:70])} — {euro(p['prezzo'])}")
-    righe.append(f"\n👉 {config.PAMPLING_SITO}\n\n#Pampling #CodiceSconto")
+    righe.append(f'\n👕 <a href="{html.escape(config.PAMPLING_SITO, quote=True)}"><b>Vai su Pampling</b></a>\n\n#Pampling #CodiceSconto')
     _chiama("sendMessage", {"chat_id": CANALE, "text": "\n".join(righe), "parse_mode": "HTML"})
