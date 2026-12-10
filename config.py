@@ -10,7 +10,7 @@ NOME_SITO = "PrezziRadar"
 DOMINIO = "https://prezziradar.it"
 DESCRIZIONE_SITO = ("Le migliori offerte Amazon del giorno, minimi storici ed errori di prezzo "
                     "scovati in automatico ogni ora. Tech, casa, moda, cura della persona e molto altro.")
-TELEGRAM_LINK_PUBBLICO = "https://t.me/prezziradar"   # link del canale Telegram
+TELEGRAM_LINK_PUBBLICO = "https://t.me/prezziradarita"   # link del canale Telegram
 
 # --- Amazon -----------------------------------------------------------------
 AMAZON_TAG = "gamin066-21"
