@@ -1,5 +1,6 @@
 """Giro completo: cerca offerte, controlla quelle vecchie, pubblica su Telegram, rigenera il sito.
 Viene lanciato ogni ora da GitHub Actions (.github/workflows/aggiorna.yml)."""
+import math
 import os
 import sys
 
@@ -29,11 +30,18 @@ def main():
         if tg and in_orario:
             # prima gli errori di prezzo e i minimi, poi lo sconto più alto
             # punteggio: sconto pesato sulla popolarità (n. recensioni)
-            import math
             aggiunte.sort(key=lambda o: (o["errore"], o["sconto"] * math.log10(10 + (o.get("recensioni") or 0))
                                          + (15 if o["minimo"] else 0)), reverse=True)
             for o in aggiunte[:config.TELEGRAM_MAX_PER_ORA]:
                 telegram.pubblica_offerta(o)
+        # Canale Harry Potter
+        if config.HP_ATTIVO and config.HP_CANALE:
+            nuovi_hp = amazon.cerca_nuove(keepa, stato, canale="hp")
+            aggiunte_hp = amazon.arricchisci_e_salva(keepa, stato, nuovi_hp, canale="hp")
+            if tg and in_orario:
+                aggiunte_hp.sort(key=lambda o: o["sconto"] * math.log10(10 + (o.get("recensioni") or 0)), reverse=True)
+                for o in aggiunte_hp[:config.HP_MAX_PER_ORA]:
+                    telegram.pubblica_offerta(o)
     else:
         print("[main] KEEPA_KEY mancante: salto Amazon")
 
@@ -50,6 +58,17 @@ def main():
             attive_p = [o for o in stato["offerte"].values() if o["fonte"] == "pampling" and o["stato"] == "attiva"]
             telegram.promemoria_pampling(attive_p)
             stato["post_pampling"].append(slot)
+
+    # 2b) Post fissi del canale HP (promemoria Pampling e pubblicità del canale generale)
+    if tg and config.HP_ATTIVO and config.HP_CANALE:
+        slot_hp = "hp-" + ora_roma.strftime("%Y-%m-%d-") + str(ora_roma.hour)
+        if slot_hp not in stato["post_pampling"]:
+            if ora_roma.hour in config.HP_ORE_PAMPLING:
+                telegram.promemoria_pampling([], chat=config.HP_CANALE)
+                stato["post_pampling"].append(slot_hp)
+            elif config.HP_PROMO_GENERALE.get(ora_roma.weekday()) == ora_roma.hour:
+                telegram.promo_canale_generale(config.HP_CANALE)
+                stato["post_pampling"].append(slot_hp)
 
     # 3) Pulizia, sito, salvataggio
     archivio.pulisci(stato, config.ORE_OFFERTA_TERMINATA)

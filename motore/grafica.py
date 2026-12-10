@@ -44,17 +44,26 @@ def _a_capo(draw, testo, font, larg, righe_max):
     return righe
 
 
-def _sfondo():
+TEMI = {
+    "gen": {"sfondo": (12, 13, 18), "alone": (120, 50, 0), "anelli": (48, 30, 18), "accento": (255, 122, 0),
+            "accento2": (255, 170, 40), "logo": "logo.png", "marchio": "PrezziRadar"},
+    "hp": {"sfondo": (20, 11, 46), "alone": (90, 50, 150), "anelli": (70, 52, 40), "accento": (200, 150, 50),
+           "accento2": (255, 216, 119), "logo": "logo_hp.png", "marchio": "Radar Magico"},
+}
+
+
+def _sfondo(t):
+    SFONDO = t["sfondo"]
     img = Image.new("RGB", (W, H), SFONDO)
     d = ImageDraw.Draw(img)
     # alone arancio + anelli radar a destra
     alone = Image.new("L", (W, H), 0)
     ImageDraw.Draw(alone).ellipse((640, 120, 1400, 880), fill=70)
     alone = alone.filter(ImageFilter.GaussianBlur(160))
-    img.paste(Image.new("RGB", (W, H), (120, 50, 0)), (0, 0), alone)
+    img.paste(Image.new("RGB", (W, H), t["alone"]), (0, 0), alone)
     cx, cy = 1000, 500
     for r in range(110, 760, 110):
-        d.ellipse((cx - r, cy - r, cx + r, cy + r), outline=(48, 30, 18), width=2)
+        d.ellipse((cx - r, cy - r, cx + r, cy + r), outline=t["anelli"], width=2)
     return img
 
 
@@ -72,7 +81,9 @@ def _prodotto(url):
 
 def crea(o, foto=None, terminata=False):
     """Ritorna i byte JPG dell'anteprima. `foto` = PIL.Image già pronta (per i test)."""
-    img = _sfondo()
+    t = TEMI.get(o.get("canale"), TEMI["gen"])
+    ARANCIO, ARANCIO2, SFONDO = t["accento"], t["accento2"], t["sfondo"]
+    img = _sfondo(t)
     d = ImageDraw.Draw(img)
 
     # carta bianca col prodotto
@@ -89,8 +100,8 @@ def crea(o, foto=None, terminata=False):
         py = cy0 + 40 + (cy1 - cy0 - 150 - foto.height) // 2
         img.paste(foto, (px, py), foto)
     fa = _f("Bold", 30)
-    t = "amazon.it" if o.get("fonte") == "amazon" else "pampling.com"
-    d.text(((cx0 + cx1) // 2, cy1 - 52), t, font=fa, fill=(35, 35, 40), anchor="mm")
+    sito = "amazon.it" if o.get("fonte") == "amazon" else "pampling.com"
+    d.text(((cx0 + cx1) // 2, cy1 - 52), sito, font=fa, fill=(35, 35, 40), anchor="mm")
 
     x0, x1 = 660, 1230
     # etichetta in alto
@@ -149,9 +160,9 @@ def crea(o, foto=None, terminata=False):
         d.text((sx, 832), f"{str(o['voto']).replace('.', ',')}{rec}", font=fv, fill=(210, 212, 220), anchor="lm")
 
     # logo + marchio
-    logo = Image.open(os.path.join(RIS, "logo.png")).resize((76, 76), Image.LANCZOS)
+    logo = Image.open(os.path.join(RIS, t["logo"])).resize((76, 76), Image.LANCZOS)
     img.paste(logo, (x1 - 76, 860), logo)
-    d.text((x1 - 92, 898), "PrezziRadar", font=_f("Bold", 34), fill=(255, 255, 255), anchor="rm")
+    d.text((x1 - 92, 898), t["marchio"], font=_f("Bold", 34), fill=(255, 255, 255), anchor="rm")
 
     if terminata:
         img = ImageOps.grayscale(img).convert("RGB")

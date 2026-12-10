@@ -40,13 +40,13 @@ def _root_per_sezione(keepa, stato):
     return gruppi
 
 
-def _selezione(categorie=None, pagina=0):
+def _selezione(categorie=None, pagina=0, titolo=None, sconto_min=None):
     sel = {
         "page": pagina,
         "domainId": config.KEEPA_DOMINIO,
         "priceTypes": [TIPO_PREZZO],
         "dateRange": 3,                      # confronto con la media 90 giorni
-        "deltaPercentRange": [config.SCONTO_MINIMO, 100],
+        "deltaPercentRange": [sconto_min or config.SCONTO_MINIMO, 100],
         "currentRange": [config.PREZZO_MIN_EURO * 100, config.PREZZO_MAX_EURO * 100],
         "minRating": int(config.VOTO_MINIMO * 10),
         "hasReviews": True,
@@ -58,6 +58,8 @@ def _selezione(categorie=None, pagina=0):
     }
     if categorie:
         sel["includeCategories"] = categorie[:50]
+    if titolo:
+        sel["titleSearch"] = titolo
     return sel
 
 
@@ -68,14 +70,23 @@ def _media90(deal):
         return -1
 
 
-def cerca_nuove(keepa, stato):
-    """Interroga Keepa sezione per sezione e ritorna la lista di nuove offerte valide."""
-    gruppi = _root_per_sezione(keepa, stato)
+PREFISSO = {"gen": "amz-", "hp": "hpa-"}
+
+
+def cerca_nuove(keepa, stato, canale="gen"):
+    """Interroga Keepa e ritorna la lista di nuove offerte valide per il canale indicato."""
     candidati = {}
-    richieste = [(s, ids) for s, ids in gruppi.items()] or [(None, None)]
-    for sezione, ids in richieste:
+    hp = canale == "hp"
+    if hp:
+        richieste = [(None, None, t) for t in config.HP_RICERCHE]
+        sconto_min, rec_min = config.HP_SCONTO_MINIMO, config.HP_RECENSIONI_MINIME
+    else:
+        gruppi = _root_per_sezione(keepa, stato)
+        richieste = [(s, ids, None) for s, ids in gruppi.items()] or [(None, None, None)]
+        sconto_min, rec_min = config.SCONTO_MINIMO, config.RECENSIONI_MINIME
+    for sezione, ids, titolo in richieste:
         try:
-            deals = keepa.offerte(_selezione(ids))
+            deals = keepa.offerte(_selezione(ids, titolo=titolo, sconto_min=sconto_min))
         except Exception as e:
             print(f"[amazon] errore deal {sezione}: {e}")
             continue
@@ -90,11 +101,11 @@ def cerca_nuove(keepa, stato):
             if attuale <= 0 or media <= 0 or attuale >= media:
                 continue
             sconto = round((media - attuale) / media * 100)
-            if sconto < config.SCONTO_MINIMO:
+            if sconto < sconto_min:
                 continue
             if voto >= 0 and voto < config.VOTO_MINIMO * 10:
                 continue
-            if 0 <= n_rec < config.RECENSIONI_MINIME:
+            if 0 <= n_rec < rec_min:
                 continue
             candidati[asin] = {
                 "asin": asin, "titolo": d.get("title") or "", "prezzo": attuale, "media90": media,
@@ -106,17 +117,17 @@ def cerca_nuove(keepa, stato):
     # scarta quelli già in archivio attivi o controllati di recente
     nuovi = []
     for asin, c in candidati.items():
-        esistente = stato["offerte"].get("amz-" + asin)
+        esistente = stato["offerte"].get(PREFISSO[canale] + asin)
         if esistente and esistente.get("stato") == "attiva":
             continue
-        if asin in stato["visti"]:
+        if (("hp:" if hp else "") + asin) in stato["visti"]:
             continue
         nuovi.append(c)
     nuovi.sort(key=lambda c: c["sconto"], reverse=True)
     return nuovi[:120]
 
 
-def arricchisci_e_salva(keepa, stato, nuovi):
+def arricchisci_e_salva(keepa, stato, nuovi, canale="gen"):
     """Scarica categoria e minimo storico dei nuovi candidati e li salva in archivio."""
     if not nuovi:
         return []
@@ -134,7 +145,7 @@ def arricchisci_e_salva(keepa, stato, nuovi):
         c = per_asin.get(asin)
         if not c:
             continue
-        stato["visti"][asin] = archivio.iso(ora)
+        stato["visti"][("hp:" if canale == "hp" else "") + asin] = archivio.iso(ora)
         albero = [n.get("name", "") for n in (p.get("categoryTree") or [])]
         stats = p.get("stats") or {}
         minimo90 = -1
@@ -147,7 +158,7 @@ def arricchisci_e_salva(keepa, stato, nuovi):
             immagine = url_immagine(p["imagesCSV"])
         minimo = minimo90 > 0 and c["prezzo"] <= minimo90
         offerta = {
-            "id": "amz-" + asin, "fonte": "amazon", "asin": asin,
+            "id": PREFISSO[canale] + asin, "fonte": "amazon", "asin": asin, "canale": canale,
             "titolo": (p.get("title") or c["titolo"]).strip(),
             "immagine": immagine, "prezzo": c["prezzo"], "prezzo_rif": c["media90"],
             "sconto": c["sconto"], "voto": c["voto"], "recensioni": c["recensioni"],

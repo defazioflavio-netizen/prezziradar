@@ -36,6 +36,16 @@ TELEGRAM_ORA_INIZIO = 8           # non pubblica di notte
 TELEGRAM_ORA_FINE = 23
 PAMPLING_ORE_POST = [10, 19]      # orari (Italia) del promemoria codice Pampling
 
+# --- Canale Harry Potter (Radar Magico) -------------------------------------
+HP_CANALE = "@radrmagico"         # link pubblico del canale HP
+HP_ATTIVO = True
+HP_RICERCHE = ["harry potter", "hogwarts", "grifondoro", "serpeverde", "corvonero", "tassorosso"]
+HP_SCONTO_MINIMO = 15
+HP_RECENSIONI_MINIME = 10
+HP_MAX_PER_ORA = 2
+HP_ORE_PAMPLING = [18]            # promemoria FLAVIODEE sul canale HP
+HP_PROMO_GENERALE = {0: 12, 3: 12, 5: 12}   # giorno settimana (0=lun) : ora -> pubblicità @prezziradarita
+
 ORE_OFFERTA_TERMINATA = 24        # quanto resta visibile (oscurata) un'offerta finita
 MAX_OFFERTE_PER_SEZIONE = 200
 

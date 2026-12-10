@@ -47,12 +47,18 @@ def _chiama(metodo, dati, file=None):
     return None
 
 
+def _chat(o):
+    return config.HP_CANALE if o.get("canale") == "hp" else CANALE
+
+
 def _bottone(o):
     testo = "🛒 Acquista ora su Amazon" if o["fonte"] == "amazon" else "👕 Vai su Pampling"
     return {"inline_keyboard": [[{"text": testo, "url": o["link"]}]]}
 
 
 def _hashtag(o):
+    if o.get("canale") == "hp":
+        return "#HarryPotter"
     titolo = config.SEZIONI.get(o["sezione"], ("Offerte",))[0].split(" ")[0]
     return "#" + "".join(ch for ch in titolo if ch.isalnum())
 
@@ -100,12 +106,12 @@ def pubblica_offerta(o):
         print(f"[grafica] errore: {e}")
         foto = None
     if foto:
-        r = _chiama("sendPhoto", {"chat_id": CANALE, "caption": testo[:1024], "parse_mode": "HTML",
+        r = _chiama("sendPhoto", {"chat_id": _chat(o), "caption": testo[:1024], "parse_mode": "HTML",
                                   "reply_markup": _bottone(o)}, file={"photo": ("offerta.jpg", foto, "image/jpeg")})
         if r:
             o["tg"] = {"id": r["message_id"], "foto": True, "grafica": True}
             return True
-    r = _chiama("sendMessage", {"chat_id": CANALE, "text": testo, "parse_mode": "HTML",
+    r = _chiama("sendMessage", {"chat_id": _chat(o), "text": testo, "parse_mode": "HTML",
                                 "reply_markup": _bottone(o), "disable_web_page_preview": True})
     if r:
         o["tg"] = {"id": r["message_id"], "foto": False}
@@ -123,21 +129,31 @@ def segna_terminata(o):
         try:
             foto = grafica.crea(o, terminata=True)
             media = {"type": "photo", "media": "attach://foto", "caption": testo, "parse_mode": "HTML"}
-            if _chiama("editMessageMedia", {"chat_id": CANALE, "message_id": tg["id"], "media": media,
+            if _chiama("editMessageMedia", {"chat_id": _chat(o), "message_id": tg["id"], "media": media,
                                             "reply_markup": vuoto},
                        file={"foto": ("terminata.jpg", foto, "image/jpeg")}):
                 return
         except Exception as e:
             print(f"[grafica] terminata errore: {e}")
     if tg.get("foto"):
-        _chiama("editMessageCaption", {"chat_id": CANALE, "message_id": tg["id"], "caption": testo,
+        _chiama("editMessageCaption", {"chat_id": _chat(o), "message_id": tg["id"], "caption": testo,
                                        "parse_mode": "HTML", "reply_markup": vuoto})
     else:
-        _chiama("editMessageText", {"chat_id": CANALE, "message_id": tg["id"], "text": testo,
+        _chiama("editMessageText", {"chat_id": _chat(o), "message_id": tg["id"], "text": testo,
                                     "parse_mode": "HTML", "disable_web_page_preview": True, "reply_markup": vuoto})
 
 
-def promemoria_pampling(offerte_pampling):
+def promo_canale_generale(chat):
+    testo = ("📡 <b>Cerchi offerte anche su tutto il resto?</b>\n\n"
+             "Su <b>PrezziRadar</b> trovi ogni giorno le migliori offerte Amazon: tech, casa, moda, "
+             "minimi storici ed errori di prezzo, controllati ogni ora.\n\n"
+             f'👉 <a href="{config.TELEGRAM_LINK_PUBBLICO}"><b>Unisciti a PrezziRadar</b></a>')
+    _chiama("sendMessage", {"chat_id": chat, "text": testo, "parse_mode": "HTML", "disable_web_page_preview": True,
+                            "reply_markup": {"inline_keyboard": [[{"text": "📡 Vai a PrezziRadar",
+                                                                   "url": config.TELEGRAM_LINK_PUBBLICO}]]}})
+
+
+def promemoria_pampling(offerte_pampling, chat=None):
     righe = ["🧦 <b>PROMEMORIA PAMPLING</b>\n",
              f"Su Pampling usa il codice sconto <b>{config.PAMPLING_CODICE}</b> e ricevi "
              "un paio di calzini in omaggio con ogni ordine! 🎁"]
@@ -153,4 +169,7 @@ def promemoria_pampling(offerte_pampling):
         for p in prodotti:
             righe.append(f"• {html.escape(p['titolo'][:70])} — {euro(p['prezzo'])}")
     righe.append(f'\n👕 <a href="{html.escape(config.PAMPLING_SITO, quote=True)}"><b>Vai su Pampling</b></a>\n\n#Pampling #CodiceSconto')
-    _chiama("sendMessage", {"chat_id": CANALE, "text": "\n".join(righe), "parse_mode": "HTML"})
+    _chiama("sendMessage", {"chat_id": chat or CANALE, "text": "\n".join(righe), "parse_mode": "HTML",
+                            "disable_web_page_preview": True,
+                            "reply_markup": {"inline_keyboard": [[{"text": "👕 Vai su Pampling",
+                                                                   "url": config.PAMPLING_SITO}]]}})
