@@ -2,6 +2,11 @@ name: Aggiorna offerte
 
 on:
   workflow_dispatch:          # avviato ogni ora da cron-job.org (o a mano)
+    inputs:
+      azione:
+        description: "Azione speciale (vuoto = giro normale; promo_hp = pubblicità PrezziRadar su Radar Magico)"
+        required: false
+        default: ""
 
 concurrency:
   group: aggiorna
@@ -29,6 +34,7 @@ jobs:
           KEEPA_KEY: ${{ secrets.KEEPA_KEY || secrets.KEPA_KEY }}
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CANALE: ${{ secrets.TELEGRAM_CANALE }}
+          AZIONE: ${{ github.event.inputs.azione }}
         run: python -m motore.main
 
       - name: Salva l'archivio delle offerte

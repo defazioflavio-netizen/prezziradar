@@ -144,13 +144,17 @@ def segna_terminata(o):
 
 
 def promo_canale_generale(chat):
-    testo = ("📡 <b>Cerchi offerte anche su tutto il resto?</b>\n\n"
-             "Su <b>PrezziRadar</b> trovi ogni giorno le migliori offerte Amazon: tech, casa, moda, "
-             "minimi storici ed errori di prezzo, controllati ogni ora.\n\n"
+    testo = ("📡 <b>Non solo magia: offerte su tutto!</b>\n\n"
+             "Ti piace Radar Magico? Allora non perderti <b>PrezziRadar</b>, il nostro canale con le migliori "
+             "offerte Amazon su <b>tecnologia, casa, moda, giochi</b> e tanto altro 🛍️\n\n"
+             "📉 Minimi storici ed errori di prezzo\n"
+             "⏰ Prezzi controllati ogni ora\n"
+             "🎄 Perfetto per i regali di Natale\n\n"
              f'👉 <a href="{config.TELEGRAM_LINK_PUBBLICO}"><b>Unisciti a PrezziRadar</b></a>')
-    _chiama("sendMessage", {"chat_id": chat, "text": testo, "parse_mode": "HTML", "disable_web_page_preview": True,
-                            "reply_markup": {"inline_keyboard": [[{"text": "📡 Vai a PrezziRadar",
-                                                                   "url": config.TELEGRAM_LINK_PUBBLICO}]]}})
+    return _chiama("sendMessage", {"chat_id": chat, "text": testo, "parse_mode": "HTML",
+                                   "disable_web_page_preview": True,
+                                   "reply_markup": {"inline_keyboard": [[{"text": "📡 Iscriviti a PrezziRadar",
+                                                                          "url": config.TELEGRAM_LINK_PUBBLICO}]]}})
 
 
 def promemoria_pampling(offerte_pampling, chat=None):

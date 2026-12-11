@@ -10,6 +10,11 @@ from .keepa_client import Keepa
 
 
 def main():
+    azione = os.environ.get("AZIONE", "")
+    if azione == "promo_hp":
+        telegram.promo_canale_generale(config.HP_CANALE)
+        print("[main] promo PrezziRadar pubblicata su", config.HP_CANALE)
+        return
     stato = archivio.carica()
     ora_roma = archivio.adesso_roma()
     in_orario = config.TELEGRAM_ORA_INIZIO <= ora_roma.hour < config.TELEGRAM_ORA_FINE
