@@ -7,6 +7,10 @@ on:
         description: "Azione speciale (vuoto = giro normale; promo_hp = pubblicità PrezziRadar su Radar Magico)"
         required: false
         default: ""
+      ids:
+        description: "ID offerte per azione 'card' (separati da virgola)"
+        required: false
+        default: ""
 
 concurrency:
   group: aggiorna
@@ -35,6 +39,7 @@ jobs:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CANALE: ${{ secrets.TELEGRAM_CANALE }}
           AZIONE: ${{ github.event.inputs.azione }}
+          CARD_IDS: ${{ github.event.inputs.ids }}
         run: python -m motore.main
 
       - name: Salva l'archivio delle offerte
@@ -42,6 +47,7 @@ jobs:
           git config user.name "prezziradar-bot"
           git config user.email "bot@users.noreply.github.com"
           git add dati/stato.json
+          [ -d storie ] && git add storie || true
           git diff --staged --quiet && exit 0
           git commit -m "Aggiornamento offerte [skip ci]"
           for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done

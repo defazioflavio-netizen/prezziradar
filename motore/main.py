@@ -16,6 +16,16 @@ def main():
         print("[main] promo PrezziRadar pubblicata su", config.HP_CANALE)
         return
     stato = archivio.carica()
+    if azione == "card":
+        from . import grafica
+        os.makedirs("storie", exist_ok=True)
+        for i in filter(None, os.environ.get("CARD_IDS", "").split(",")):
+            o = stato["offerte"].get(i.strip())
+            if o:
+                with open(f"storie/{i.strip()}.jpg", "wb") as f:
+                    f.write(grafica.crea(o, terminata=o["stato"] == "terminata"))
+                print("[main] card creata", i)
+        return
     ora_roma = archivio.adesso_roma()
     in_orario = config.TELEGRAM_ORA_INIZIO <= ora_roma.hour < config.TELEGRAM_ORA_FINE
     tg = telegram.attivo()
