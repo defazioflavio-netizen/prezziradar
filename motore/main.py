@@ -11,6 +11,18 @@ from .keepa_client import Keepa
 
 def main():
     azione = os.environ.get("AZIONE", "")
+    if azione == "foto":
+        base = os.environ.get("CARD_IDS", "").strip()
+        with open(base + ".txt", encoding="utf-8") as f:
+            testo = f.read().strip()
+        with open(base + ".jpg", "rb") as f:
+            foto = f.read()
+        r = telegram._chiama("sendPhoto", {"chat_id": config.HP_CANALE, "caption": testo[:1024], "parse_mode": "HTML",
+                                           "reply_markup": {"inline_keyboard": [[{"text": "👕 Vai su Pampling",
+                                                                                  "url": config.PAMPLING_SITO}]]}},
+                             file={"photo": ("promo.jpg", foto, "image/jpeg")})
+        print("[main] foto promo pubblicata" if r else "[main] foto promo NON pubblicata")
+        return
     if azione == "promo_hp":
         telegram.promo_canale_generale(config.HP_CANALE)
         print("[main] promo PrezziRadar pubblicata su", config.HP_CANALE)
