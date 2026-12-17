@@ -281,7 +281,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Giraviti",
    "errore": false,
    "fonte": "amazon",
@@ -411,7 +411,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Chiodini",
    "errore": false,
    "fonte": "amazon",
@@ -507,6 +507,32 @@
    "titolo": "Meguiar's ScratchX® 2.0, Rimuovi Graffi per Vernice Auto e Moto - Tecnologia Super Microabrasiva, Rimuovi Imperfezioni, Finitura Brillante, 207 ml, G10307EU",
    "trovata": "2026-12-10T14:42:33Z",
    "voto": 4.2
+  },
+  "amz-B0007Y09VO": {
+   "asin": "B0007Y09VO",
+   "campagne": [
+    "Offerte di Natale"
+   ],
+   "canale": "gen",
+   "controllata": "2026-12-17T12:01:20Z",
+   "dettaglio": "Corde per chitarra acustica",
+   "errore": false,
+   "fonte": "amazon",
+   "id": "amz-B0007Y09VO",
+   "immagine": "https://m.media-amazon.com/images/I/41HUdUBt2LL._SL320_.jpg",
+   "lampo": false,
+   "link": "https://www.amazon.it/dp/B0007Y09VO?tag=gamin066-21",
+   "minimo": false,
+   "prezzo": 14362,
+   "prezzo_rif": 19575,
+   "recensioni": 6422,
+   "sconto": 27,
+   "sezione": "oggettistica",
+   "stato": "attiva",
+   "tipo": "Bassi, chitarre ed equipaggiamento",
+   "titolo": "D'Addario Corde Chitarra Acustica | Corde per Chitarra Acustica | Corde Acustica | EJ17-B25 Set Corde Acustica EJ Phosphor BRZ RND WND, 13-56",
+   "trovata": "2026-12-17T12:01:20Z",
+   "voto": 4.6
   },
   "amz-B0009IQXJ0": {
    "asin": "B0009IQXJ0",
@@ -783,7 +809,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Zaini Casual",
    "errore": false,
    "fonte": "amazon",
@@ -797,7 +823,8 @@
    "recensioni": 18373,
    "sconto": 34,
    "sezione": "abbigliamento",
-   "stato": "attiva",
+   "stato": "terminata",
+   "terminata_il": "2026-12-17T12:01:08Z",
    "tipo": "Valigie, borse e accessori da viaggio",
    "titolo": "EASTPAK Pinnacle Zaino 38L, Multi-scomparto, Viaggio",
    "trovata": "2026-12-11T10:01:46Z",
@@ -914,7 +941,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Corde per chitarra acustica",
    "errore": false,
    "fonte": "amazon",
@@ -1044,7 +1071,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Bombolette spray",
    "errore": false,
    "fonte": "amazon",
@@ -1070,7 +1097,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Bombolette spray",
    "errore": false,
    "fonte": "amazon",
@@ -1542,7 +1569,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Concimi per pesci",
    "errore": false,
    "fonte": "amazon",
@@ -1703,7 +1730,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Giraviti",
    "errore": false,
    "fonte": "amazon",
@@ -1760,7 +1787,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:01:27Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Giraviti",
    "errore": false,
    "fonte": "amazon",
@@ -1813,7 +1840,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Componenti e parti",
    "errore": false,
    "fonte": "amazon",
@@ -1839,7 +1866,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Gattaiole",
    "errore": false,
    "fonte": "amazon",
@@ -1865,7 +1892,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Evidenziatori",
    "errore": false,
    "fonte": "amazon",
@@ -1890,7 +1917,7 @@
    "campagne": [
     "Offerte di Natale"
    ],
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Penne a punta porosa",
    "errore": false,
    "fonte": "amazon",
@@ -1942,7 +1969,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Seggiolini auto",
    "errore": false,
    "fonte": "amazon",
@@ -1994,7 +2021,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Penne a punta porosa",
    "errore": false,
    "fonte": "amazon",
@@ -2046,7 +2073,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Giraviti",
    "errore": false,
    "fonte": "amazon",
@@ -2801,7 +2828,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Jeans",
    "errore": false,
    "fonte": "amazon",
@@ -2905,7 +2932,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Jeans",
    "errore": false,
    "fonte": "amazon",
@@ -2931,7 +2958,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Jeans",
    "errore": false,
    "fonte": "amazon",
@@ -3277,7 +3304,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Polsini",
    "errore": false,
    "fonte": "amazon",
@@ -3458,7 +3485,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Detergenti per tettuccio apribile",
    "errore": false,
    "fonte": "amazon",
@@ -3632,33 +3659,6 @@
    "titolo": "Puma Cat Wristband Polsino, Unisex – Adulto, Black-White, UA",
    "trovata": "2026-12-15T13:01:23Z",
    "voto": 4.5
-  },
-  "amz-B0035FNQ4E": {
-   "asin": "B0035FNQ4E",
-   "campagne": [
-    "Offerte di Natale"
-   ],
-   "canale": "gen",
-   "controllata": "2026-12-16T12:00:48Z",
-   "dettaglio": "Cavi per strumenti",
-   "errore": false,
-   "fonte": "amazon",
-   "id": "amz-B0035FNQ4E",
-   "immagine": "https://m.media-amazon.com/images/I/317FfPxCh3L._SL320_.jpg",
-   "lampo": false,
-   "link": "https://www.amazon.it/dp/B0035FNQ4E?tag=gamin066-21",
-   "minimo": false,
-   "prezzo": 925,
-   "prezzo_rif": 1238,
-   "recensioni": 1425,
-   "sconto": 25,
-   "sezione": "oggettistica",
-   "stato": "terminata",
-   "terminata_il": "2026-12-16T12:01:11Z",
-   "tipo": "Accessori per riproduzione musicale",
-   "titolo": "Stagg SGC6VT BK Cavo per Strumenti Musicali S Series Vintage, Retrò, Dritto - Standard, 6m, Nero Tweed",
-   "trovata": "2026-12-11T20:01:36Z",
-   "voto": 4.3
   },
   "amz-B0036F4W4Q": {
    "asin": "B0036F4W4Q",
@@ -3901,7 +3901,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Zaini Casual",
    "errore": false,
    "fonte": "amazon",
@@ -4012,7 +4012,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Stufe elettriche",
    "errore": false,
    "fonte": "amazon",
@@ -4140,7 +4140,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Secco",
    "errore": false,
    "fonte": "amazon",
@@ -4456,7 +4456,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Accessori",
    "errore": false,
    "fonte": "amazon",
@@ -4843,7 +4843,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Carta quadrettata",
    "errore": false,
    "fonte": "amazon",
@@ -5023,6 +5023,32 @@
    "trovata": "2026-12-13T07:01:47Z",
    "voto": 4.6
   },
+  "amz-B005A3XA4A": {
+   "asin": "B005A3XA4A",
+   "campagne": [
+    "Offerte di Natale"
+   ],
+   "canale": "gen",
+   "controllata": "2026-12-17T12:01:20Z",
+   "dettaglio": "Trattamento delle acque",
+   "errore": false,
+   "fonte": "amazon",
+   "id": "amz-B005A3XA4A",
+   "immagine": "https://m.media-amazon.com/images/I/410UgBWPr9L._SL320_.jpg",
+   "lampo": false,
+   "link": "https://www.amazon.it/dp/B005A3XA4A?tag=gamin066-21",
+   "minimo": true,
+   "prezzo": 847,
+   "prezzo_rif": 1189,
+   "recensioni": 1847,
+   "sconto": 29,
+   "sezione": "animali",
+   "stato": "attiva",
+   "tipo": "Pesci e animali d'acqua",
+   "titolo": "Batteri di Avvio Acquario 236 ml - Nite-Out II Riavvio e Cambio dell'acqua",
+   "trovata": "2026-12-17T12:01:20Z",
+   "voto": 4.5
+  },
   "amz-B005G7ZV8I": {
    "asin": "B005G7ZV8I",
    "campagne": [
@@ -5136,7 +5162,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Cinture",
    "errore": false,
    "fonte": "amazon",
@@ -5375,7 +5401,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Pesci d'acquario",
    "errore": false,
    "fonte": "amazon",
@@ -5535,7 +5561,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Pantaloni",
    "errore": false,
    "fonte": "amazon",
@@ -5587,7 +5613,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Eau de Toilette",
    "errore": false,
    "fonte": "amazon",
@@ -5618,7 +5644,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:01:27Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Pile monouso",
    "errore": false,
    "fonte": "amazon",
@@ -5748,7 +5774,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Corde per chitarra elettrica",
    "errore": false,
    "fonte": "amazon",
@@ -5856,7 +5882,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Buste a perforazione universale",
    "errore": false,
    "fonte": "amazon",
@@ -6013,7 +6039,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Catene",
    "errore": false,
    "fonte": "amazon",
@@ -6194,7 +6220,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Termometri",
    "errore": false,
    "fonte": "amazon",
@@ -6751,7 +6777,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Penne a scatto",
    "errore": false,
    "fonte": "amazon",
@@ -6911,33 +6937,6 @@
    "trovata": "2026-12-12T05:01:40Z",
    "voto": 4.6
   },
-  "amz-B00ANKEKIU": {
-   "asin": "B00ANKEKIU",
-   "campagne": [
-    "Offerte di Natale"
-   ],
-   "canale": "gen",
-   "controllata": "2026-12-16T12:00:48Z",
-   "dettaglio": "Bandiere",
-   "errore": false,
-   "fonte": "amazon",
-   "id": "amz-B00ANKEKIU",
-   "immagine": "https://m.media-amazon.com/images/I/31fTqk0aTXL._SL320_.jpg",
-   "lampo": false,
-   "link": "https://www.amazon.it/dp/B00ANKEKIU?tag=gamin066-21",
-   "minimo": true,
-   "prezzo": 541,
-   "prezzo_rif": 717,
-   "recensioni": 1538,
-   "sconto": 25,
-   "sezione": "fai-da-te",
-   "stato": "terminata",
-   "terminata_il": "2026-12-16T12:01:11Z",
-   "tipo": "Decorazioni per il giardino",
-   "titolo": "AZ FLAG Bandiera Venezuela 150x90 cm Poliestere Leggero 2 Occhielli",
-   "trovata": "2026-12-14T11:01:52Z",
-   "voto": 4.6
-  },
   "amz-B00AVQ8IAC": {
    "asin": "B00AVQ8IAC",
    "campagne": [
@@ -7078,7 +7077,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Pentole universali",
    "errore": false,
    "fonte": "amazon",
@@ -7392,7 +7391,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Isolante adesivo",
    "errore": false,
    "fonte": "amazon",
@@ -7572,7 +7571,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Casseruole",
    "errore": false,
    "fonte": "amazon",
@@ -7754,7 +7753,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Prese a muro",
    "errore": false,
    "fonte": "amazon",
@@ -7832,7 +7831,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:01:27Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Materassi",
    "errore": false,
    "fonte": "amazon",
@@ -7989,7 +7988,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Materassi",
    "errore": false,
    "fonte": "amazon",
@@ -8127,7 +8126,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Plettri",
    "errore": false,
    "fonte": "amazon",
@@ -8205,7 +8204,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Plettri",
    "errore": false,
    "fonte": "amazon",
@@ -8283,7 +8282,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Accessori per macchine Fitness",
    "errore": false,
    "fonte": "amazon",
@@ -8469,7 +8468,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Calze",
    "errore": false,
    "fonte": "amazon",
@@ -8710,7 +8709,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Colore permanente",
    "errore": false,
    "fonte": "amazon",
@@ -8840,7 +8839,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Tè Assortiti",
    "errore": false,
    "fonte": "amazon",
@@ -9414,7 +9413,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Cavi Cat 6",
    "errore": false,
    "fonte": "amazon",
@@ -9466,7 +9465,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Cavi Cat 6",
    "errore": false,
    "fonte": "amazon",
@@ -9595,7 +9594,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Pile ricaricabili",
    "errore": false,
    "fonte": "amazon",
@@ -9726,7 +9725,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Colore semi permanente",
    "errore": false,
    "fonte": "amazon",
@@ -10313,7 +10312,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Colori a tempera",
    "errore": false,
    "fonte": "amazon",
@@ -10416,7 +10415,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Custodie per chiavi auto",
    "errore": false,
    "fonte": "amazon",
@@ -10468,7 +10467,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "T-Shirt",
    "errore": false,
    "fonte": "amazon",
@@ -10499,7 +10498,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "T-Shirt",
    "errore": false,
    "fonte": "amazon",
@@ -10525,7 +10524,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Catene da neve",
    "errore": false,
    "fonte": "amazon",
@@ -11882,7 +11881,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Buste per biglietti di auguri e di invito",
    "errore": false,
    "fonte": "amazon",
@@ -12781,7 +12780,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Pannolini e mutande igieniche",
    "errore": false,
    "fonte": "amazon",
@@ -12807,7 +12806,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Nidi",
    "errore": false,
    "fonte": "amazon",
@@ -12916,7 +12915,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Occhiali",
    "errore": false,
    "fonte": "amazon",
@@ -13198,6 +13197,32 @@
    "trovata": "2026-12-10T16:01:39Z",
    "voto": 4.6
   },
+  "amz-B0140JKN2G": {
+   "asin": "B0140JKN2G",
+   "campagne": [
+    "Offerte di Natale"
+   ],
+   "canale": "gen",
+   "controllata": "2026-12-17T12:01:20Z",
+   "dettaglio": "Guantoni da combattimento",
+   "errore": false,
+   "fonte": "amazon",
+   "id": "amz-B0140JKN2G",
+   "immagine": "https://m.media-amazon.com/images/I/41lQj4xl1wL._SL320_.jpg",
+   "lampo": false,
+   "link": "https://www.amazon.it/dp/B0140JKN2G?tag=gamin066-21",
+   "minimo": false,
+   "prezzo": 1599,
+   "prezzo_rif": 2287,
+   "recensioni": 12710,
+   "sconto": 30,
+   "sezione": "sport",
+   "stato": "attiva",
+   "tipo": "Sport",
+   "titolo": "Meister Glove Deodorizzatori per Pugilato e Tutti Gli Sport – Assorbe i Guanti freschi – Cedro",
+   "trovata": "2026-12-17T12:01:20Z",
+   "voto": 4.6
+  },
   "amz-B0148DA46O": {
    "asin": "B0148DA46O",
    "campagne": [
@@ -13256,7 +13281,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Cavi HDMI",
    "errore": false,
    "fonte": "amazon",
@@ -13287,7 +13312,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:01:27Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Cavi HDMI",
    "errore": false,
    "fonte": "amazon",
@@ -13313,7 +13338,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Cavi HDMI",
    "errore": false,
    "fonte": "amazon",
@@ -13339,7 +13364,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Candele in vasetto",
    "errore": false,
    "fonte": "amazon",
@@ -13390,7 +13415,7 @@
    "campagne": [
     "Offerte di Natale"
    ],
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Lettini",
    "errore": false,
    "fonte": "amazon",
@@ -13468,7 +13493,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Cavi per microfono",
    "errore": false,
    "fonte": "amazon",
@@ -13493,7 +13518,7 @@
    "campagne": [
     "Offerte di Natale"
    ],
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Candele in vasetto",
    "errore": false,
    "fonte": "amazon",
@@ -13519,7 +13544,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Candele in vasetto",
    "errore": false,
    "fonte": "amazon",
@@ -13630,7 +13655,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Cavi DisplayPort",
    "errore": false,
    "fonte": "amazon",
@@ -13656,7 +13681,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Cavi DisplayPort",
    "errore": false,
    "fonte": "amazon",
@@ -13708,7 +13733,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Cavi DisplayPort",
    "errore": false,
    "fonte": "amazon",
@@ -13760,7 +13785,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Guanti",
    "errore": false,
    "fonte": "amazon",
@@ -13786,7 +13811,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Secco",
    "errore": false,
    "fonte": "amazon",
@@ -13896,7 +13921,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Cartelle portaprogetti e cartelle a tasca",
    "errore": false,
    "fonte": "amazon",
@@ -13973,7 +13998,7 @@
    "campagne": [
     "Offerte di Natale"
    ],
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Caramelle dure e confetti",
    "errore": false,
    "fonte": "amazon",
@@ -14051,7 +14076,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Aspirarifiuti per ghiaia",
    "errore": false,
    "fonte": "amazon",
@@ -14129,7 +14154,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Cuscini",
    "errore": false,
    "fonte": "amazon",
@@ -14154,7 +14179,7 @@
    "campagne": [
     "Offerte di Natale"
    ],
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Detergenti per pelle",
    "errore": false,
    "fonte": "amazon",
@@ -14179,7 +14204,7 @@
    "campagne": [
     "Offerte di Natale"
    ],
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Assorbiodori",
    "errore": false,
    "fonte": "amazon",
@@ -14282,7 +14307,7 @@
    "campagne": [
     "Offerte di Natale"
    ],
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Martelli da carpentiere",
    "errore": true,
    "fonte": "amazon",
@@ -14308,7 +14333,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Buste a perforazione universale",
    "errore": false,
    "fonte": "amazon",
@@ -14333,7 +14358,7 @@
    "campagne": [
     "Offerte di Natale"
    ],
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Pennarelli indelebili e marcatori",
    "errore": false,
    "fonte": "amazon",
@@ -14358,7 +14383,7 @@
    "campagne": [
     "Offerte di Natale"
    ],
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Ginocchiere",
    "errore": false,
    "fonte": "amazon",
@@ -14384,7 +14409,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Candele in vasetto",
    "errore": false,
    "fonte": "amazon",
@@ -14436,7 +14461,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Cartelle a soffietto espandibili",
    "errore": false,
    "fonte": "amazon",
@@ -14678,7 +14703,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Asciugamani",
    "errore": false,
    "fonte": "amazon",
@@ -14704,7 +14729,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Borracce",
    "errore": false,
    "fonte": "amazon",
@@ -14730,7 +14755,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Guinzagli base",
    "errore": false,
    "fonte": "amazon",
@@ -14739,10 +14764,10 @@
    "lampo": false,
    "link": "https://www.amazon.it/dp/B01BY7K1SI?tag=gamin066-21",
    "minimo": false,
-   "prezzo": 2518,
+   "prezzo": 2395,
    "prezzo_rif": 3672,
    "recensioni": 3338,
-   "sconto": 31,
+   "sconto": 35,
    "sezione": "animali",
    "stato": "attiva",
    "tipo": "Cani",
@@ -14808,7 +14833,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Spugne e guanti",
    "errore": false,
    "fonte": "amazon",
@@ -14917,7 +14942,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Chicchi di caffè tostati",
    "errore": false,
    "fonte": "amazon",
@@ -14943,7 +14968,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Paradenti sportivi",
    "errore": false,
    "fonte": "amazon",
@@ -14974,7 +14999,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Ricambi e accessori per cucine",
    "errore": false,
    "fonte": "amazon",
@@ -15027,7 +15052,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Guantoni da combattimento",
    "errore": false,
    "fonte": "amazon",
@@ -15080,7 +15105,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Cavi HDMI",
    "errore": false,
    "fonte": "amazon",
@@ -15157,7 +15182,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "In scatola",
    "errore": false,
    "fonte": "amazon",
@@ -15183,7 +15208,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "In scatola",
    "errore": false,
    "fonte": "amazon",
@@ -15287,7 +15312,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Trombe auto",
    "errore": false,
    "fonte": "amazon",
@@ -15339,7 +15364,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Borracce per sport",
    "errore": false,
    "fonte": "amazon",
@@ -15495,7 +15520,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Jeans",
    "errore": false,
    "fonte": "amazon",
@@ -15521,7 +15546,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Spillatrici",
    "errore": false,
    "fonte": "amazon",
@@ -15547,7 +15572,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Rum",
    "errore": false,
    "fonte": "amazon",
@@ -15625,7 +15650,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Bande di resistenza",
    "errore": false,
    "fonte": "amazon",
@@ -15677,7 +15702,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Evidenziatori",
    "errore": false,
    "fonte": "amazon",
@@ -15755,7 +15780,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Cialde e capsule di caffè",
    "errore": false,
    "fonte": "amazon",
@@ -15911,7 +15936,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Cavi HDMI",
    "errore": false,
    "fonte": "amazon",
@@ -16020,7 +16045,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Secco",
    "errore": false,
    "fonte": "amazon",
@@ -16130,7 +16155,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Imbracature con pettorina",
    "errore": false,
    "fonte": "amazon",
@@ -16208,7 +16233,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Bustine",
    "errore": false,
    "fonte": "amazon",
@@ -16234,7 +16259,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Lampadine a LED",
    "errore": false,
    "fonte": "amazon",
@@ -16313,7 +16338,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Orologi da polso",
    "errore": false,
    "fonte": "amazon",
@@ -16339,7 +16364,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Infradito",
    "errore": false,
    "fonte": "amazon",
@@ -16679,7 +16704,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Cesti regalo con tè",
    "errore": false,
    "fonte": "amazon",
@@ -16758,7 +16783,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Sneaker casual",
    "errore": false,
    "fonte": "amazon",
@@ -16767,10 +16792,10 @@
    "lampo": false,
    "link": "https://www.amazon.it/dp/B01M0OV2DD?tag=gamin066-21",
    "minimo": false,
-   "prezzo": 4237,
+   "prezzo": 4168,
    "prezzo_rif": 5619,
    "recensioni": 76745,
-   "sconto": 25,
+   "sconto": 26,
    "sezione": "abbigliamento",
    "stato": "attiva",
    "tipo": "Donna",
@@ -16834,7 +16859,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:01:27Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Cassette porta attrezzi",
    "errore": false,
    "fonte": "amazon",
@@ -16860,7 +16885,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Gel",
    "errore": false,
    "fonte": "amazon",
@@ -16963,7 +16988,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Colture batteriche",
    "errore": false,
    "fonte": "amazon",
@@ -17093,7 +17118,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Secco",
    "errore": false,
    "fonte": "amazon",
@@ -17107,7 +17132,8 @@
    "recensioni": 111,
    "sconto": 25,
    "sezione": "animali",
-   "stato": "attiva",
+   "stato": "terminata",
+   "terminata_il": "2026-12-17T12:01:08Z",
    "tipo": "Cani",
    "titolo": "Schesir, Cibo Secco per Cani Adulti di Taglia Media Linea Mantenimento al Gusto Pesce Crocchette - Sacco da 3 kg",
    "trovata": "2026-12-10T17:01:51Z",
@@ -17249,7 +17275,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:01:27Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Jeans",
    "errore": false,
    "fonte": "amazon",
@@ -17405,7 +17431,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Guinzagli base",
    "errore": false,
    "fonte": "amazon",
@@ -17431,7 +17457,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Lettini",
    "errore": false,
    "fonte": "amazon",
@@ -17483,7 +17509,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Cavi HDMI",
    "errore": false,
    "fonte": "amazon",
@@ -17561,7 +17587,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Omogeneizzati di carne e pesce",
    "errore": false,
    "fonte": "amazon",
@@ -17614,7 +17640,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Stampini e timbri",
    "errore": false,
    "fonte": "amazon",
@@ -17697,7 +17723,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Guanti",
    "errore": false,
    "fonte": "amazon",
@@ -17749,7 +17775,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Sdraiette e dondolini",
    "errore": false,
    "fonte": "amazon",
@@ -17958,7 +17984,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Snack per igiene orale",
    "errore": false,
    "fonte": "amazon",
@@ -18165,7 +18191,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Candele in vasetto",
    "errore": false,
    "fonte": "amazon",
@@ -18244,7 +18270,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Cinture",
    "errore": false,
    "fonte": "amazon",
@@ -18406,7 +18432,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Lenzuola coprimaterasso",
    "errore": false,
    "fonte": "amazon",
@@ -18432,7 +18458,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:01:27Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Bikini e Slip",
    "errore": false,
    "fonte": "amazon",
@@ -18770,7 +18796,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Assorbenti, traverse letto, barriere e protezioni",
    "errore": false,
    "fonte": "amazon",
@@ -19186,7 +19212,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Matite di legno",
    "errore": false,
    "fonte": "amazon",
@@ -19477,7 +19503,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Pannolini e mutande igieniche",
    "errore": false,
    "fonte": "amazon",
@@ -19711,7 +19737,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Umido",
    "errore": false,
    "fonte": "amazon",
@@ -19789,7 +19815,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Ombretti",
    "errore": false,
    "fonte": "amazon",
@@ -19820,7 +19846,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Camicie con collo button-down",
    "errore": false,
    "fonte": "amazon",
@@ -20298,7 +20324,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Zinco",
    "errore": false,
    "fonte": "amazon",
@@ -20621,7 +20647,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Pantaloni sportivi",
    "errore": false,
    "fonte": "amazon",
@@ -20647,7 +20673,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Felpe con cappuccio",
    "errore": false,
    "fonte": "amazon",
@@ -21237,7 +21263,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "T-shirt",
    "errore": false,
    "fonte": "amazon",
@@ -21797,7 +21823,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Cavi Cat 6",
    "errore": false,
    "fonte": "amazon",
@@ -22268,7 +22294,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:01:27Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Set punte per trapani",
    "errore": false,
    "fonte": "amazon",
@@ -22674,7 +22700,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "T-shirt",
    "errore": false,
    "fonte": "amazon",
@@ -22918,7 +22944,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Felpe con cappuccio",
    "errore": false,
    "fonte": "amazon",
@@ -23001,7 +23027,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Maglioni",
    "errore": false,
    "fonte": "amazon",
@@ -23471,7 +23497,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Giraviti",
    "errore": false,
    "fonte": "amazon",
@@ -23862,7 +23888,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Camicie con collo button-down",
    "errore": false,
    "fonte": "amazon",
@@ -23914,7 +23940,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "T-shirt",
    "errore": false,
    "fonte": "amazon",
@@ -23940,7 +23966,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "T-shirt",
    "errore": false,
    "fonte": "amazon",
@@ -24075,7 +24101,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Pantaloni pigiama",
    "errore": false,
    "fonte": "amazon",
@@ -24158,7 +24184,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "T-shirt",
    "errore": false,
    "fonte": "amazon",
@@ -24345,7 +24371,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Pantaloni pigiama",
    "errore": false,
    "fonte": "amazon",
@@ -24876,7 +24902,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Felpe con cappuccio",
    "errore": false,
    "fonte": "amazon",
@@ -25031,7 +25057,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "T-shirt",
    "errore": false,
    "fonte": "amazon",
@@ -25108,7 +25134,7 @@
    "campagne": [
     "Offerte di Natale"
    ],
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Lingerie & Intimo",
    "errore": false,
    "fonte": "amazon",
@@ -25212,7 +25238,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Bikini e Slip",
    "errore": false,
    "fonte": "amazon",
@@ -25264,7 +25290,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Bikini e Slip",
    "errore": false,
    "fonte": "amazon",
@@ -25290,7 +25316,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Lingerie & Intimo",
    "errore": false,
    "fonte": "amazon",
@@ -25378,7 +25404,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Finestrini laterali",
    "errore": false,
    "fonte": "amazon",
@@ -25487,7 +25513,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Cavi Cat 6",
    "errore": false,
    "fonte": "amazon",
@@ -25696,7 +25722,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "In scatola",
    "errore": false,
    "fonte": "amazon",
@@ -25774,7 +25800,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Cavi USB",
    "errore": false,
    "fonte": "amazon",
@@ -25799,7 +25825,7 @@
    "campagne": [
     "Offerte di Natale"
    ],
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Reggiseni basic",
    "errore": true,
    "fonte": "amazon",
@@ -25824,7 +25850,7 @@
    "campagne": [
     "Offerte di Natale"
    ],
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Set per levigatura e lucidatura",
    "errore": false,
    "fonte": "amazon",
@@ -25984,7 +26010,7 @@
    "campagne": [
     "Offerte di Natale"
    ],
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Casse per PC",
    "errore": false,
    "fonte": "amazon",
@@ -26015,7 +26041,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Candele in vasetto",
    "errore": false,
    "fonte": "amazon",
@@ -26040,7 +26066,7 @@
    "campagne": [
     "Offerte di Natale"
    ],
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Contenitori e buste per tramezzini e alimenti",
    "errore": false,
    "fonte": "amazon",
@@ -26120,7 +26146,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Giochi",
    "errore": false,
    "fonte": "amazon",
@@ -26173,7 +26199,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Marsupi alla moda",
    "errore": false,
    "fonte": "amazon",
@@ -26303,7 +26329,7 @@
    "campagne": [
     "Offerte di Natale"
    ],
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Catene da neve",
    "errore": false,
    "fonte": "amazon",
@@ -26407,7 +26433,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Tute da ginnastica",
    "errore": false,
    "fonte": "amazon",
@@ -26490,7 +26516,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Corde per chitarra classica",
    "errore": false,
    "fonte": "amazon",
@@ -26568,7 +26594,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Felpe con cappuccio",
    "errore": false,
    "fonte": "amazon",
@@ -26646,7 +26672,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Canotte e top",
    "errore": false,
    "fonte": "amazon",
@@ -26781,7 +26807,7 @@
    "campagne": [
     "Offerte di Natale"
    ],
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Giochi",
    "errore": false,
    "fonte": "amazon",
@@ -26806,7 +26832,7 @@
    "campagne": [
     "Offerte di Natale"
    ],
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Giochi",
    "errore": false,
    "fonte": "amazon",
@@ -26831,7 +26857,7 @@
    "campagne": [
     "Offerte di Natale"
    ],
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "ATV",
    "errore": false,
    "fonte": "amazon",
@@ -28037,7 +28063,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Collant e calzamaglie",
    "errore": false,
    "fonte": "amazon",
@@ -28063,7 +28089,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Collant e calzamaglie",
    "errore": false,
    "fonte": "amazon",
@@ -28401,7 +28427,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Golosità  croccanti",
    "errore": false,
    "fonte": "amazon",
@@ -28697,7 +28723,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Jeans",
    "errore": false,
    "fonte": "amazon",
@@ -28706,10 +28732,10 @@
    "lampo": false,
    "link": "https://www.amazon.it/dp/B07JP65X5M?tag=gamin066-21",
    "minimo": false,
-   "prezzo": 2000,
+   "prezzo": 1699,
    "prezzo_rif": 2576,
    "recensioni": 23079,
-   "sconto": 22,
+   "sconto": 34,
    "sezione": "abbigliamento",
    "stato": "attiva",
    "tipo": "Uomo",
@@ -29771,7 +29797,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Felpe con cappuccio",
    "errore": false,
    "fonte": "amazon",
@@ -29854,7 +29880,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Tappetini",
    "errore": false,
    "fonte": "amazon",
@@ -31393,7 +31419,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Felpe con cappuccio",
    "errore": false,
    "fonte": "amazon",
@@ -31683,7 +31709,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Felpe con cappuccio",
    "errore": false,
    "fonte": "amazon",
@@ -31709,7 +31735,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Felpe con cappuccio",
    "errore": false,
    "fonte": "amazon",
@@ -33623,7 +33649,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Tacchetti",
    "errore": false,
    "fonte": "amazon",
@@ -34234,7 +34260,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:01:27Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Rossetti",
    "errore": false,
    "fonte": "amazon",
@@ -34603,7 +34629,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Spremiagrumi",
    "errore": false,
    "fonte": "amazon",
@@ -34948,7 +34974,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Set punte per cacciavite",
    "errore": false,
    "fonte": "amazon",
@@ -35833,7 +35859,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Pianoforti digitali da casa",
    "errore": false,
    "fonte": "amazon",
@@ -35916,7 +35942,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "T-shirt",
    "errore": false,
    "fonte": "amazon",
@@ -36694,7 +36720,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Felpe con cappuccio",
    "errore": false,
    "fonte": "amazon",
@@ -37030,6 +37056,37 @@
    "trovata": "2026-12-15T12:01:25Z",
    "voto": 4.6
   },
+  "amz-B07YCPHLX8": {
+   "asin": "B07YCPHLX8",
+   "campagne": [
+    "Offerte di Natale"
+   ],
+   "canale": "gen",
+   "controllata": "2026-12-17T12:01:20Z",
+   "dettaglio": "Felpe senza cappuccio",
+   "errore": false,
+   "fonte": "amazon",
+   "id": "amz-B07YCPHLX8",
+   "immagine": "https://m.media-amazon.com/images/I/41ISDS+Yi6L._SL320_.jpg",
+   "lampo": false,
+   "link": "https://www.amazon.it/dp/B07YCPHLX8?tag=gamin066-21",
+   "minimo": true,
+   "prezzo": 1515,
+   "prezzo_rif": 2922,
+   "recensioni": 3844,
+   "sconto": 48,
+   "sezione": "abbigliamento",
+   "stato": "attiva",
+   "tg": {
+    "foto": true,
+    "grafica": true,
+    "id": 446
+   },
+   "tipo": "Bambini e ragazzi",
+   "titolo": "Felpa Girocollo Levi's Kids Boys Crewneck",
+   "trovata": "2026-12-17T12:01:20Z",
+   "voto": 4.6
+  },
   "amz-B07YCQGYFW": {
    "asin": "B07YCQGYFW",
    "campagne": [
@@ -37062,7 +37119,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Felpe senza cappuccio",
    "errore": false,
    "fonte": "amazon",
@@ -37218,7 +37275,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Blocchi spiralati",
    "errore": false,
    "fonte": "amazon",
@@ -37346,7 +37403,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Indicatori di stato della batteria",
    "errore": false,
    "fonte": "amazon",
@@ -37537,7 +37594,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Sandali",
    "errore": false,
    "fonte": "amazon",
@@ -37771,7 +37828,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Felpe senza cappuccio",
    "errore": false,
    "fonte": "amazon",
@@ -37874,7 +37931,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T09:00:46Z",
+   "controllata": "2026-12-17T12:01:20Z",
    "dettaglio": "Prodotti per la pulizia",
    "errore": false,
    "fonte": "amazon",
@@ -37884,20 +37941,19 @@
    "link": "https://www.amazon.it/dp/B0813WYH7J?tag=gamin066-21",
    "minimo": false,
    "prezzo": 799,
-   "prezzo_rif": 1270,
+   "prezzo_rif": 1267,
    "recensioni": 12334,
    "sconto": 37,
    "sezione": "fai-da-te",
-   "stato": "terminata",
-   "terminata_il": "2026-12-17T09:01:17Z",
+   "stato": "attiva",
    "tg": {
     "foto": true,
     "grafica": true,
-    "id": 417
+    "id": 448
    },
    "tipo": "Barbecue e picnic",
    "titolo": "Weber Detergente Q e Pulse",
-   "trovata": "2026-12-16T20:01:26Z",
+   "trovata": "2026-12-17T12:01:20Z",
    "voto": 4.4
   },
   "amz-B0815HNVK7": {
@@ -37906,7 +37962,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:01:27Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Giacche di pile",
    "errore": false,
    "fonte": "amazon",
@@ -37920,7 +37976,8 @@
    "recensioni": 39896,
    "sconto": 34,
    "sezione": "abbigliamento",
-   "stato": "attiva",
+   "stato": "terminata",
+   "terminata_il": "2026-12-17T12:01:08Z",
    "tipo": "Abbigliamento sportivo specifico",
    "titolo": "Columbia Steens Mountain, Felpa in Pile con Cerniera, Uomo, 2.0",
    "trovata": "2026-12-17T05:01:27Z",
@@ -38587,7 +38644,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Acqua distillata",
    "errore": false,
    "fonte": "amazon",
@@ -38613,7 +38670,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Deviatori",
    "errore": false,
    "fonte": "amazon",
@@ -39371,7 +39428,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:01:27Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Calze",
    "errore": false,
    "fonte": "amazon",
@@ -39818,7 +39875,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Lavagne bianche",
    "errore": false,
    "fonte": "amazon",
@@ -39869,7 +39926,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Borse portapneumatici",
    "errore": false,
    "fonte": "amazon",
@@ -40135,7 +40192,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Felpe con cappuccio",
    "errore": false,
    "fonte": "amazon",
@@ -40310,7 +40367,7 @@
    "campagne": [
     "Offerte di Natale"
    ],
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Detergenti per WC",
    "errore": false,
    "fonte": "amazon",
@@ -40335,7 +40392,7 @@
    "campagne": [
     "Offerte di Natale"
    ],
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Mobili a terra",
    "errore": false,
    "fonte": "amazon",
@@ -40354,33 +40411,6 @@
    "titolo": "Schildmeyer Gloria 146545 - Mobile base lavabo, materiale a base di legno, colore: verde menta, giallo oro, 61,2 x 57,1 x 30,1 cm",
    "trovata": "2026-12-10T14:40:34Z",
    "voto": 4.6
-  },
-  "amz-B0862RFPTY": {
-   "asin": "B0862RFPTY",
-   "campagne": [
-    "Offerte di Natale"
-   ],
-   "canale": "gen",
-   "controllata": "2026-12-16T12:00:48Z",
-   "dettaglio": "Giochi di società",
-   "errore": false,
-   "fonte": "amazon",
-   "id": "amz-B0862RFPTY",
-   "immagine": "https://m.media-amazon.com/images/I/51LPmUMVM8L._SL320_.jpg",
-   "lampo": false,
-   "link": "https://www.amazon.it/dp/B0862RFPTY?tag=gamin066-21",
-   "minimo": true,
-   "prezzo": 2136,
-   "prezzo_rif": 2668,
-   "recensioni": 1188,
-   "sconto": 20,
-   "sezione": "giochi-bambini",
-   "stato": "terminata",
-   "terminata_il": "2026-12-16T12:01:11Z",
-   "tipo": "Giochi da tavola, di società e accessori",
-   "titolo": "Mattel Games UNO Gigante, gioco di carte dai 7 anni, 2-10 giocatori",
-   "trovata": "2026-12-13T12:01:34Z",
-   "voto": 4.8
   },
   "amz-B0866RZZKK": {
    "asin": "B0866RZZKK",
@@ -40497,7 +40527,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Maglioni",
    "errore": false,
    "fonte": "amazon",
@@ -40611,7 +40641,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Maglioni",
    "errore": false,
    "fonte": "amazon",
@@ -40798,7 +40828,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Maglioni",
    "errore": false,
    "fonte": "amazon",
@@ -40855,7 +40885,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Maglioni",
    "errore": false,
    "fonte": "amazon",
@@ -41396,7 +41426,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Felpe con cappuccio",
    "errore": false,
    "fonte": "amazon",
@@ -41422,7 +41452,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Ricariche penne",
    "errore": false,
    "fonte": "amazon",
@@ -41505,7 +41535,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Felpe con cappuccio",
    "errore": false,
    "fonte": "amazon",
@@ -41531,7 +41561,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Felpe con cappuccio",
    "errore": false,
    "fonte": "amazon",
@@ -41609,7 +41639,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Felpe",
    "errore": false,
    "fonte": "amazon",
@@ -41692,7 +41722,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "T-Shirt",
    "errore": false,
    "fonte": "amazon",
@@ -41770,7 +41800,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "T-Shirt",
    "errore": false,
    "fonte": "amazon",
@@ -41847,40 +41877,13 @@
    "trovata": "2026-12-15T12:01:25Z",
    "voto": 4.6
   },
-  "amz-B0872NJTMB": {
-   "asin": "B0872NJTMB",
-   "campagne": [
-    "Offerte di Natale"
-   ],
-   "canale": "gen",
-   "controllata": "2026-12-16T12:00:48Z",
-   "dettaglio": "Canotte",
-   "errore": false,
-   "fonte": "amazon",
-   "id": "amz-B0872NJTMB",
-   "immagine": "https://m.media-amazon.com/images/I/41sYPBkVYuL._SL320_.jpg",
-   "lampo": false,
-   "link": "https://www.amazon.it/dp/B0872NJTMB?tag=gamin066-21",
-   "minimo": false,
-   "prezzo": 2322,
-   "prezzo_rif": 2905,
-   "recensioni": 22781,
-   "sconto": 20,
-   "sezione": "abbigliamento",
-   "stato": "terminata",
-   "terminata_il": "2026-12-16T12:01:11Z",
-   "tipo": "Uomo",
-   "titolo": "Under Armour Uomo UA HG Armour Comp SL Shirt",
-   "trovata": "2026-12-11T01:01:43Z",
-   "voto": 4.4
-  },
   "amz-B0872NJTMK": {
    "asin": "B0872NJTMK",
    "campagne": [
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:01:27Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "T-Shirt",
    "errore": false,
    "fonte": "amazon",
@@ -41905,7 +41908,7 @@
    "campagne": [
     "Offerte di Natale"
    ],
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "T-Shirt",
    "errore": false,
    "fonte": "amazon",
@@ -41957,7 +41960,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Pantaloncini",
    "errore": false,
    "fonte": "amazon",
@@ -41983,7 +41986,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Canotte",
    "errore": false,
    "fonte": "amazon",
@@ -42061,7 +42064,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Set morsetti",
    "errore": false,
    "fonte": "amazon",
@@ -42113,7 +42116,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Gomme da cancellare",
    "errore": false,
    "fonte": "amazon",
@@ -42190,7 +42193,7 @@
    "campagne": [
     "Offerte di Natale"
    ],
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "In scatola",
    "errore": false,
    "fonte": "amazon",
@@ -42216,7 +42219,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Secco",
    "errore": false,
    "fonte": "amazon",
@@ -42299,7 +42302,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Giochi",
    "errore": false,
    "fonte": "amazon",
@@ -42325,7 +42328,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Sveglie",
    "errore": false,
    "fonte": "amazon",
@@ -42404,7 +42407,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Manubri",
    "errore": false,
    "fonte": "amazon",
@@ -42461,7 +42464,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Motoseghe",
    "errore": false,
    "fonte": "amazon",
@@ -42591,7 +42594,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Tappetini igienici multiuso",
    "errore": false,
    "fonte": "amazon",
@@ -42642,7 +42645,7 @@
    "campagne": [
     "Offerte di Natale"
    ],
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "T-shirt",
    "errore": false,
    "fonte": "amazon",
@@ -42746,7 +42749,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Lubrificanti e gel stimolanti",
    "errore": false,
    "fonte": "amazon",
@@ -42772,7 +42775,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "In scatola",
    "errore": false,
    "fonte": "amazon",
@@ -42824,7 +42827,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Umido",
    "errore": false,
    "fonte": "amazon",
@@ -43103,7 +43106,7 @@
    "campagne": [
     "Offerte di Natale"
    ],
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Imbottiture cinture di sicurezza",
    "errore": false,
    "fonte": "amazon",
@@ -43154,7 +43157,7 @@
    "campagne": [
     "Offerte di Natale"
    ],
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Federe",
    "errore": false,
    "fonte": "amazon",
@@ -43179,7 +43182,7 @@
    "campagne": [
     "Offerte di Natale"
    ],
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Cuscini termici",
    "errore": false,
    "fonte": "amazon",
@@ -43287,7 +43290,7 @@
    "campagne": [
     "Offerte di Natale"
    ],
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Affilatori",
    "errore": false,
    "fonte": "amazon",
@@ -43339,7 +43342,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Autovetture",
    "errore": false,
    "fonte": "amazon",
@@ -43444,7 +43447,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Salviette detergenti",
    "errore": false,
    "fonte": "amazon",
@@ -43469,7 +43472,7 @@
    "campagne": [
     "Offerte di Natale"
    ],
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Borse per chitarra elettrica",
    "errore": false,
    "fonte": "amazon",
@@ -43609,7 +43612,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Spazzole metalliche",
    "errore": false,
    "fonte": "amazon",
@@ -43635,7 +43638,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Pannolini per bambini",
    "errore": false,
    "fonte": "amazon",
@@ -43661,7 +43664,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Cucitrici e fissatrici",
    "errore": false,
    "fonte": "amazon",
@@ -43739,7 +43742,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Sveglie",
    "errore": false,
    "fonte": "amazon",
@@ -43764,7 +43767,7 @@
    "campagne": [
     "Offerte di Natale"
    ],
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Set di lenzuola e federe",
    "errore": false,
    "fonte": "amazon",
@@ -43841,7 +43844,7 @@
    "campagne": [
     "Offerte di Natale"
    ],
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Sterilizzatori",
    "errore": false,
    "fonte": "amazon",
@@ -44030,7 +44033,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Shampoo",
    "errore": false,
    "fonte": "amazon",
@@ -44108,7 +44111,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Felpe senza cappuccio",
    "errore": false,
    "fonte": "amazon",
@@ -44160,7 +44163,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Additivi per carburante",
    "errore": false,
    "fonte": "amazon",
@@ -44238,7 +44241,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Colori per barba e baffi",
    "errore": false,
    "fonte": "amazon",
@@ -44264,7 +44267,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Tiralatte",
    "errore": false,
    "fonte": "amazon",
@@ -44289,7 +44292,7 @@
    "campagne": [
     "Offerte di Natale"
    ],
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Bastoni singoli",
    "errore": false,
    "fonte": "amazon",
@@ -44398,7 +44401,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "PenDrive",
    "errore": false,
    "fonte": "amazon",
@@ -44450,7 +44453,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Alimentatori per pedaliere",
    "errore": false,
    "fonte": "amazon",
@@ -44528,7 +44531,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Pannolini e mutande igieniche",
    "errore": false,
    "fonte": "amazon",
@@ -44632,7 +44635,7 @@
    "campagne": [
     "Offerte di Natale"
    ],
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Disidratato",
    "errore": false,
    "fonte": "amazon",
@@ -44684,7 +44687,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Giochi",
    "errore": false,
    "fonte": "amazon",
@@ -44709,7 +44712,7 @@
    "campagne": [
     "Offerte di Natale"
    ],
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Dolcificanti",
    "errore": false,
    "fonte": "amazon",
@@ -44729,40 +44732,13 @@
    "trovata": "2026-12-10T14:40:34Z",
    "voto": 4.3
   },
-  "amz-B08KSY45MX": {
-   "asin": "B08KSY45MX",
-   "campagne": [
-    "Offerte di Natale"
-   ],
-   "canale": "gen",
-   "controllata": "2026-12-16T12:00:48Z",
-   "dettaglio": "Set di stoviglie",
-   "errore": false,
-   "fonte": "amazon",
-   "id": "amz-B08KSY45MX",
-   "immagine": "https://m.media-amazon.com/images/I/31XljcjLpvL._SL320_.jpg",
-   "lampo": false,
-   "link": "https://www.amazon.it/dp/B08KSY45MX?tag=gamin066-21",
-   "minimo": false,
-   "prezzo": 1820,
-   "prezzo_rif": 2309,
-   "recensioni": 2606,
-   "sconto": 21,
-   "sezione": "giochi-bambini",
-   "stato": "terminata",
-   "terminata_il": "2026-12-16T12:01:11Z",
-   "tipo": "Allattamento e pappa",
-   "titolo": "LÄSSIG Set di stoviglie per bambini, piatto ciotola tazza cucchiaio, senza BPA/Dish Set PP/Cellulose Tiny Farmer Goose",
-   "trovata": "2026-12-10T23:01:47Z",
-   "voto": 4.6
-  },
   "amz-B08KWHS5SD": {
    "asin": "B08KWHS5SD",
    "campagne": [
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Pile monouso",
    "errore": false,
    "fonte": "amazon",
@@ -44891,7 +44867,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:01:27Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Penne a scatto",
    "errore": false,
    "fonte": "amazon",
@@ -45243,7 +45219,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Sneaker casual",
    "errore": false,
    "fonte": "amazon",
@@ -45456,7 +45432,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:01:27Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Vernice",
    "errore": false,
    "fonte": "amazon",
@@ -46137,7 +46113,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Slip",
    "errore": false,
    "fonte": "amazon",
@@ -46435,7 +46411,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "T-Shirt",
    "errore": false,
    "fonte": "amazon",
@@ -46487,7 +46463,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Stringicavi",
    "errore": false,
    "fonte": "amazon",
@@ -46879,6 +46855,37 @@
    "titolo": "Amazon Essentials Maglione A Collo Alto Intrecciato con Screziatura Donna, Verde Oliva, L",
    "trovata": "2026-12-11T10:01:46Z",
    "voto": 4.3
+  },
+  "amz-B08T7JBWS5": {
+   "asin": "B08T7JBWS5",
+   "campagne": [
+    "Offerte di Natale"
+   ],
+   "canale": "gen",
+   "controllata": "2026-12-17T12:01:20Z",
+   "dettaglio": "Maglioni",
+   "errore": false,
+   "fonte": "amazon",
+   "id": "amz-B08T7JBWS5",
+   "immagine": "https://m.media-amazon.com/images/I/41rtiko0O2L._SL320_.jpg",
+   "lampo": false,
+   "link": "https://www.amazon.it/dp/B08T7JBWS5?tag=gamin066-21",
+   "minimo": false,
+   "prezzo": 1285,
+   "prezzo_rif": 2124,
+   "recensioni": 13426,
+   "sconto": 40,
+   "sezione": "abbigliamento",
+   "stato": "attiva",
+   "tg": {
+    "foto": true,
+    "grafica": true,
+    "id": 447
+   },
+   "tipo": "Donna",
+   "titolo": "Amazon Essentials Maglione A Collo Alto Intrecciato con Screziatura Donna, Castagna Scuro Puntinato, L",
+   "trovata": "2026-12-17T12:01:20Z",
+   "voto": 4.2
   },
   "amz-B08T7JC6Y3": {
    "asin": "B08T7JC6Y3",
@@ -47594,7 +47601,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Zoccoli",
    "errore": false,
    "fonte": "amazon",
@@ -47723,7 +47730,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Macchine da caffè tazza singola",
    "errore": false,
    "fonte": "amazon",
@@ -48045,7 +48052,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Felpe con cappuccio",
    "errore": false,
    "fonte": "amazon",
@@ -48129,7 +48136,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Felpe con cappuccio",
    "errore": false,
    "fonte": "amazon",
@@ -48285,7 +48292,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Felpe con cappuccio",
    "errore": false,
    "fonte": "amazon",
@@ -48707,7 +48714,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Felpe con cappuccio",
    "errore": false,
    "fonte": "amazon",
@@ -48863,7 +48870,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Felpe con cappuccio",
    "errore": false,
    "fonte": "amazon",
@@ -48889,7 +48896,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Pantaloni sportivi",
    "errore": false,
    "fonte": "amazon",
@@ -49019,7 +49026,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Camicie con collo button-down",
    "errore": false,
    "fonte": "amazon",
@@ -49279,7 +49286,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Canotte e top",
    "errore": false,
    "fonte": "amazon",
@@ -49648,7 +49655,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Bustine",
    "errore": false,
    "fonte": "amazon",
@@ -49753,7 +49760,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Tappetini gioco e palestrine",
    "errore": false,
    "fonte": "amazon",
@@ -49882,7 +49889,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Etichette multifunzione",
    "errore": false,
    "fonte": "amazon",
@@ -49986,7 +49993,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "T-shirt",
    "errore": false,
    "fonte": "amazon",
@@ -50064,7 +50071,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Palle da Basket",
    "errore": false,
    "fonte": "amazon",
@@ -50299,7 +50306,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Smalti in gel",
    "errore": false,
    "fonte": "amazon",
@@ -50482,7 +50489,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Canotte e top",
    "errore": false,
    "fonte": "amazon",
@@ -50773,7 +50780,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:01:27Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Calze da neve",
    "errore": false,
    "fonte": "amazon",
@@ -51525,7 +51532,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Ombretti",
    "errore": false,
    "fonte": "amazon",
@@ -51603,7 +51610,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Giochi",
    "errore": false,
    "fonte": "amazon",
@@ -51783,7 +51790,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Secco",
    "errore": false,
    "fonte": "amazon",
@@ -51809,7 +51816,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Giochi di società",
    "errore": false,
    "fonte": "amazon",
@@ -51834,7 +51841,7 @@
    "campagne": [
     "Offerte di Natale"
    ],
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Decalcomanie",
    "errore": false,
    "fonte": "amazon",
@@ -51860,7 +51867,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Riduttori per WC",
    "errore": false,
    "fonte": "amazon",
@@ -51886,7 +51893,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Riduttori per WC",
    "errore": false,
    "fonte": "amazon",
@@ -51963,7 +51970,7 @@
    "campagne": [
     "Offerte di Natale"
    ],
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Boxer aderenti",
    "errore": false,
    "fonte": "amazon",
@@ -52020,7 +52027,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Set di lenzuola e federe",
    "errore": false,
    "fonte": "amazon",
@@ -52051,7 +52058,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Bicchieri salvagoccia",
    "errore": false,
    "fonte": "amazon",
@@ -52103,7 +52110,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Bikini e Slip",
    "errore": false,
    "fonte": "amazon",
@@ -52128,7 +52135,7 @@
    "campagne": [
     "Offerte di Natale"
    ],
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "",
    "errore": false,
    "fonte": "amazon",
@@ -52241,7 +52248,7 @@
    "campagne": [
     "Offerte di Natale"
    ],
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Altoparlanti",
    "errore": false,
    "fonte": "amazon",
@@ -52271,7 +52278,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Altoparlanti",
    "errore": false,
    "fonte": "amazon",
@@ -52302,7 +52309,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Cuffie gaming",
    "errore": false,
    "fonte": "amazon",
@@ -52354,7 +52361,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "In scatola",
    "errore": false,
    "fonte": "amazon",
@@ -52406,7 +52413,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Cialde e capsule di caffè",
    "errore": false,
    "fonte": "amazon",
@@ -52432,7 +52439,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Cialde e capsule di caffè",
    "errore": false,
    "fonte": "amazon",
@@ -52458,7 +52465,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Cialde e capsule di caffè",
    "errore": false,
    "fonte": "amazon",
@@ -52483,7 +52490,7 @@
    "campagne": [
     "Offerte di Natale"
    ],
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Ombretti",
    "errore": false,
    "fonte": "amazon",
@@ -52508,7 +52515,7 @@
    "campagne": [
     "Offerte di Natale"
    ],
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "In scatola",
    "errore": false,
    "fonte": "amazon",
@@ -52534,7 +52541,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Corde per saltare",
    "errore": false,
    "fonte": "amazon",
@@ -52642,7 +52649,7 @@
    "campagne": [
     "Offerte di Natale"
    ],
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Torce elettriche portatili (standard)",
    "errore": true,
    "fonte": "amazon",
@@ -52668,7 +52675,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Cinture",
    "errore": false,
    "fonte": "amazon",
@@ -52693,7 +52700,7 @@
    "campagne": [
     "Offerte di Natale"
    ],
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Cinture",
    "errore": false,
    "fonte": "amazon",
@@ -52745,7 +52752,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Cinture",
    "errore": false,
    "fonte": "amazon",
@@ -52875,7 +52882,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Nastro per mascheratura",
    "errore": false,
    "fonte": "amazon",
@@ -52958,7 +52965,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T06:00:42Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Catene",
    "errore": false,
    "fonte": "amazon",
@@ -53451,6 +53458,32 @@
    "titolo": "C.A.M.P. - ICE MASTER EVO - XL - 45/47 - Grigio chiaro",
    "trovata": "2026-12-11T21:01:43Z",
    "voto": 4.7
+  },
+  "amz-B09HZGBQ17": {
+   "asin": "B09HZGBQ17",
+   "campagne": [
+    "Offerte di Natale"
+   ],
+   "canale": "gen",
+   "controllata": "2026-12-17T12:01:20Z",
+   "dettaglio": "Pantofole",
+   "errore": false,
+   "fonte": "amazon",
+   "id": "amz-B09HZGBQ17",
+   "immagine": "https://m.media-amazon.com/images/I/21-HlI0hHVL._SL320_.jpg",
+   "lampo": false,
+   "link": "https://www.amazon.it/dp/B09HZGBQ17?tag=gamin066-21",
+   "minimo": false,
+   "prezzo": 1699,
+   "prezzo_rif": 2149,
+   "recensioni": 26384,
+   "sconto": 21,
+   "sezione": "abbigliamento",
+   "stato": "attiva",
+   "tipo": "Uomo",
+   "titolo": "adidas Unisex - Adulto Adilette Shower Regular Slipper, Core Black/Core Black/Core Black, 40.5 EU",
+   "trovata": "2026-12-17T12:01:20Z",
+   "voto": 4.2
   },
   "amz-B09J2CXPDW": {
    "asin": "B09J2CXPDW",
@@ -55726,6 +55759,32 @@
    "trovata": "2026-12-10T18:01:40Z",
    "voto": 4.7
   },
+  "amz-B09TCJXXTM": {
+   "asin": "B09TCJXXTM",
+   "campagne": [
+    "Offerte di Natale"
+   ],
+   "canale": "gen",
+   "controllata": "2026-12-17T12:01:20Z",
+   "dettaglio": "Punte ad attacco esagonale",
+   "errore": false,
+   "fonte": "amazon",
+   "id": "amz-B09TCJXXTM",
+   "immagine": "https://m.media-amazon.com/images/I/312Nre5UHbL._SL320_.jpg",
+   "lampo": false,
+   "link": "https://www.amazon.it/dp/B09TCJXXTM?tag=gamin066-21",
+   "minimo": false,
+   "prezzo": 2124,
+   "prezzo_rif": 2669,
+   "recensioni": 273,
+   "sconto": 20,
+   "sezione": "fai-da-te",
+   "stato": "attiva",
+   "tipo": "Utensili elettrici e a mano",
+   "titolo": "Bosch Professional Set di 5 Punte da Calcestruzzo HEX-5 (per Calcestruzzo, Ø 4/5/6/8/10 mm, Accessori Perforatrice a Percussione)",
+   "trovata": "2026-12-17T12:01:20Z",
+   "voto": 4.6
+  },
   "amz-B09TDHBHH3": {
    "asin": "B09TDHBHH3",
    "campagne": [
@@ -56173,7 +56232,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Borracce",
    "errore": false,
    "fonte": "amazon",
@@ -56251,7 +56310,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Collant e calzamaglie",
    "errore": false,
    "fonte": "amazon",
@@ -56277,7 +56336,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Collant e calzamaglie",
    "errore": false,
    "fonte": "amazon",
@@ -58653,6 +58712,32 @@
    "trovata": "2026-12-10T20:01:37Z",
    "voto": 4.6
   },
+  "amz-B0B4NK1VH4": {
+   "asin": "B0B4NK1VH4",
+   "campagne": [
+    "Offerte di Natale"
+   ],
+   "canale": "gen",
+   "controllata": "2026-12-17T12:01:20Z",
+   "dettaglio": "Borracce",
+   "errore": false,
+   "fonte": "amazon",
+   "id": "amz-B0B4NK1VH4",
+   "immagine": "https://m.media-amazon.com/images/I/31q7gXBC8sL._SL320_.jpg",
+   "lampo": false,
+   "link": "https://www.amazon.it/dp/B0B4NK1VH4?tag=gamin066-21",
+   "minimo": false,
+   "prezzo": 1119,
+   "prezzo_rif": 1507,
+   "recensioni": 5671,
+   "sconto": 26,
+   "sezione": "oggettistica",
+   "stato": "attiva",
+   "tipo": "Scuola e materiale didattico",
+   "titolo": "Mepal - Borraccia Pop-up Campus Ermetica per la Scuola - Priva di BPA e Lavabile in Lavastoviglie - 400 ml - Avengers",
+   "trovata": "2026-12-17T12:01:20Z",
+   "voto": 4.3
+  },
   "amz-B0B5266XD2": {
    "asin": "B0B5266XD2",
    "campagne": [
@@ -59203,7 +59288,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:01:27Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Orologi da polso",
    "errore": false,
    "fonte": "amazon",
@@ -59255,7 +59340,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Orologi da polso",
    "errore": false,
    "fonte": "amazon",
@@ -59281,7 +59366,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Orologi da polso",
    "errore": false,
    "fonte": "amazon",
@@ -59332,7 +59417,7 @@
    "campagne": [
     "Offerte di Natale"
    ],
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Gasatori d'acqua",
    "errore": false,
    "fonte": "amazon",
@@ -59410,7 +59495,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Singoli",
    "errore": false,
    "fonte": "amazon",
@@ -59435,7 +59520,7 @@
    "campagne": [
     "Offerte di Natale"
    ],
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Ciotole",
    "errore": false,
    "fonte": "amazon",
@@ -59461,7 +59546,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Porte",
    "errore": false,
    "fonte": "amazon",
@@ -59513,7 +59598,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Bicchieri salvagoccia",
    "errore": false,
    "fonte": "amazon",
@@ -59539,7 +59624,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Borracce",
    "errore": false,
    "fonte": "amazon",
@@ -59617,7 +59702,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Borracce",
    "errore": false,
    "fonte": "amazon",
@@ -59669,7 +59754,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Borracce",
    "errore": false,
    "fonte": "amazon",
@@ -59695,7 +59780,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Borracce",
    "errore": false,
    "fonte": "amazon",
@@ -59747,7 +59832,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Borracce",
    "errore": false,
    "fonte": "amazon",
@@ -59773,7 +59858,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Borracce",
    "errore": false,
    "fonte": "amazon",
@@ -59799,7 +59884,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Borracce",
    "errore": false,
    "fonte": "amazon",
@@ -59825,7 +59910,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Borracce",
    "errore": false,
    "fonte": "amazon",
@@ -59877,7 +59962,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Borracce",
    "errore": false,
    "fonte": "amazon",
@@ -59903,7 +59988,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Borracce",
    "errore": false,
    "fonte": "amazon",
@@ -59929,7 +60014,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Borracce per sport",
    "errore": false,
    "fonte": "amazon",
@@ -59981,7 +60066,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Borracce",
    "errore": false,
    "fonte": "amazon",
@@ -60007,7 +60092,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Borracce",
    "errore": false,
    "fonte": "amazon",
@@ -60033,7 +60118,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Borracce",
    "errore": false,
    "fonte": "amazon",
@@ -60085,7 +60170,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Borracce",
    "errore": false,
    "fonte": "amazon",
@@ -60137,7 +60222,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Borracce",
    "errore": false,
    "fonte": "amazon",
@@ -60163,7 +60248,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Borracce",
    "errore": false,
    "fonte": "amazon",
@@ -60241,7 +60326,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Penne a scatto",
    "errore": false,
    "fonte": "amazon",
@@ -60401,7 +60486,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Tute",
    "errore": false,
    "fonte": "amazon",
@@ -60410,10 +60495,10 @@
    "lampo": false,
    "link": "https://www.amazon.it/dp/B0BCL6LVCB?tag=gamin066-21",
    "minimo": false,
-   "prezzo": 1999,
+   "prezzo": 1899,
    "prezzo_rif": 2917,
    "recensioni": 7163,
-   "sconto": 31,
+   "sconto": 35,
    "sezione": "abbigliamento",
    "stato": "attiva",
    "tipo": "Uomo",
@@ -60743,7 +60828,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Luci notturne per bambini",
    "errore": false,
    "fonte": "amazon",
@@ -60846,7 +60931,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Set di biberon",
    "errore": false,
    "fonte": "amazon",
@@ -60872,7 +60957,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Telai",
    "errore": false,
    "fonte": "amazon",
@@ -60898,7 +60983,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Singoli",
    "errore": false,
    "fonte": "amazon",
@@ -61090,7 +61175,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Bikini e Slip",
    "errore": false,
    "fonte": "amazon",
@@ -61121,7 +61206,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Bikini e Slip",
    "errore": false,
    "fonte": "amazon",
@@ -61224,7 +61309,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Pantofole",
    "errore": false,
    "fonte": "amazon",
@@ -61328,7 +61413,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Cartucce",
    "errore": false,
    "fonte": "amazon",
@@ -61598,7 +61683,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Sneaker casual",
    "errore": false,
    "fonte": "amazon",
@@ -61989,7 +62074,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Stivali",
    "errore": false,
    "fonte": "amazon",
@@ -62041,7 +62126,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Stivali",
    "errore": false,
    "fonte": "amazon",
@@ -62172,7 +62257,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Sneaker casual",
    "errore": false,
    "fonte": "amazon",
@@ -62432,7 +62517,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Levigatrici e lucidatrici",
    "errore": false,
    "fonte": "amazon",
@@ -62564,7 +62649,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Set da Ping pong",
    "errore": false,
    "fonte": "amazon",
@@ -62641,7 +62726,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Ricambi e accessori per lavatrici",
    "errore": false,
    "fonte": "amazon",
@@ -62693,7 +62778,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Spray profumati per la stanza",
    "errore": false,
    "fonte": "amazon",
@@ -62719,7 +62804,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Tranquillanti",
    "errore": false,
    "fonte": "amazon",
@@ -62901,7 +62986,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Calze sportive",
    "errore": false,
    "fonte": "amazon",
@@ -62915,7 +63000,8 @@
    "recensioni": 3519,
    "sconto": 27,
    "sezione": "abbigliamento",
-   "stato": "attiva",
+   "stato": "terminata",
+   "terminata_il": "2026-12-17T12:01:08Z",
    "tipo": "Uomo",
    "titolo": "adidas Unisex - Adulto Linear Crew Cushioned 3 Pair Pack Socks, Black/White, 40-42",
    "trovata": "2026-12-15T18:01:18Z",
@@ -62927,7 +63013,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Calze",
    "errore": false,
    "fonte": "amazon",
@@ -63005,7 +63091,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Calze sportive",
    "errore": false,
    "fonte": "amazon",
@@ -63057,7 +63143,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Calze",
    "errore": false,
    "fonte": "amazon",
@@ -63109,7 +63195,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Calzini a tre quarti",
    "errore": false,
    "fonte": "amazon",
@@ -63268,7 +63354,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Calze",
    "errore": false,
    "fonte": "amazon",
@@ -63606,7 +63692,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Leggii musicali",
    "errore": false,
    "fonte": "amazon",
@@ -63632,7 +63718,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Tazze e tazzine da caffè",
    "errore": false,
    "fonte": "amazon",
@@ -63689,7 +63775,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Impermeabili",
    "errore": false,
    "fonte": "amazon",
@@ -63715,7 +63801,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Assorbenti esterni",
    "errore": false,
    "fonte": "amazon",
@@ -63741,7 +63827,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Sneaker casual",
    "errore": false,
    "fonte": "amazon",
@@ -63819,7 +63905,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Borracce",
    "errore": false,
    "fonte": "amazon",
@@ -63871,7 +63957,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Borracce",
    "errore": false,
    "fonte": "amazon",
@@ -63949,7 +64035,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "T-shirt",
    "errore": false,
    "fonte": "amazon",
@@ -64000,7 +64086,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Multiprese",
    "errore": false,
    "fonte": "amazon",
@@ -64026,7 +64112,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Multiprese",
    "errore": false,
    "fonte": "amazon",
@@ -64130,7 +64216,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Guanti da portiere",
    "errore": false,
    "fonte": "amazon",
@@ -64156,7 +64242,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Guanti da portiere",
    "errore": false,
    "fonte": "amazon",
@@ -64207,7 +64293,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Pistole in gommapiuma",
    "errore": false,
    "fonte": "amazon",
@@ -64414,7 +64500,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Borracce",
    "errore": false,
    "fonte": "amazon",
@@ -64596,7 +64682,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Borracce",
    "errore": false,
    "fonte": "amazon",
@@ -64648,7 +64734,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Borracce",
    "errore": false,
    "fonte": "amazon",
@@ -64674,7 +64760,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Borracce",
    "errore": false,
    "fonte": "amazon",
@@ -64700,7 +64786,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Borracce",
    "errore": false,
    "fonte": "amazon",
@@ -64752,7 +64838,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Borracce",
    "errore": false,
    "fonte": "amazon",
@@ -64986,7 +65072,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Borracce",
    "errore": false,
    "fonte": "amazon",
@@ -65064,7 +65150,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Tranquillanti",
    "errore": false,
    "fonte": "amazon",
@@ -65116,7 +65202,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Trattamenti topici",
    "errore": false,
    "fonte": "amazon",
@@ -65168,7 +65254,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Prese a muro",
    "errore": false,
    "fonte": "amazon",
@@ -65246,7 +65332,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Correttori a nastro",
    "errore": false,
    "fonte": "amazon",
@@ -65454,7 +65540,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Stivali",
    "errore": false,
    "fonte": "amazon",
@@ -65610,7 +65696,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Stivali",
    "errore": false,
    "fonte": "amazon",
@@ -65765,7 +65851,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Cartucce",
    "errore": false,
    "fonte": "amazon",
@@ -65816,7 +65902,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Blocchi appunti e taccuini",
    "errore": false,
    "fonte": "amazon",
@@ -65842,7 +65928,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Forni a microonde standard",
    "errore": false,
    "fonte": "amazon",
@@ -65999,7 +66085,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Sneaker casual",
    "errore": false,
    "fonte": "amazon",
@@ -66055,7 +66141,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Biberon in plastica",
    "errore": false,
    "fonte": "amazon",
@@ -66107,7 +66193,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Testine di ricambio per spazzolini",
    "errore": false,
    "fonte": "amazon",
@@ -66159,7 +66245,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Lucidalabbra",
    "errore": false,
    "fonte": "amazon",
@@ -66315,7 +66401,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Stampini e timbri",
    "errore": false,
    "fonte": "amazon",
@@ -66367,7 +66453,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "T-Shirt",
    "errore": false,
    "fonte": "amazon",
@@ -66653,7 +66739,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Blocchi Yoga",
    "errore": false,
    "fonte": "amazon",
@@ -66679,7 +66765,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Coprimaterasso",
    "errore": false,
    "fonte": "amazon",
@@ -70033,7 +70119,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Slime",
    "errore": false,
    "fonte": "amazon",
@@ -70721,7 +70807,7 @@
    "campagne": [
     "Offerte di Natale"
    ],
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Calze da neve",
    "errore": false,
    "fonte": "amazon",
@@ -70772,7 +70858,7 @@
    "campagne": [
     "Offerte di Natale"
    ],
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Giocattoli di peluche",
    "errore": false,
    "fonte": "amazon",
@@ -70823,7 +70909,7 @@
    "campagne": [
     "Offerte di Natale"
    ],
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Set di pentole",
    "errore": false,
    "fonte": "amazon",
@@ -70984,7 +71070,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Personaggi sproporzionati",
    "errore": false,
    "fonte": "amazon",
@@ -71067,7 +71153,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Set di igiene e benessere",
    "errore": false,
    "fonte": "amazon",
@@ -71092,7 +71178,7 @@
    "campagne": [
     "Offerte di Natale"
    ],
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Bustine",
    "errore": false,
    "fonte": "amazon",
@@ -71118,7 +71204,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Macchine da caffè tazza singola",
    "errore": false,
    "fonte": "amazon",
@@ -71221,7 +71307,7 @@
    "campagne": [
     "Offerte di Natale"
    ],
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Accessori",
    "errore": false,
    "fonte": "amazon",
@@ -71273,7 +71359,7 @@
    "campagne": [
     "Offerte di Natale"
    ],
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Scalda e raffredda biberon",
    "errore": false,
    "fonte": "amazon",
@@ -71455,7 +71541,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Carta di Manila",
    "errore": false,
    "fonte": "amazon",
@@ -71507,7 +71593,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Salviettine per toelettatura",
    "errore": false,
    "fonte": "amazon",
@@ -71533,7 +71619,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Salviettine per toelettatura",
    "errore": false,
    "fonte": "amazon",
@@ -71559,7 +71645,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Evidenziatori",
    "errore": false,
    "fonte": "amazon",
@@ -71714,7 +71800,7 @@
    "campagne": [
     "Offerte di Natale"
    ],
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Rasoi a testine rotanti",
    "errore": false,
    "fonte": "amazon",
@@ -71740,7 +71826,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Zoccoli",
    "errore": false,
    "fonte": "amazon",
@@ -71818,7 +71904,7 @@
    "campagne": [
     "Offerte di Natale"
    ],
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Regolarbarba e rifinitori",
    "errore": false,
    "fonte": "amazon",
@@ -71923,7 +72009,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Sveglie",
    "errore": false,
    "fonte": "amazon",
@@ -71949,7 +72035,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Giochi",
    "errore": false,
    "fonte": "amazon",
@@ -72052,7 +72138,7 @@
    "campagne": [
     "Offerte di Natale"
    ],
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Fodere copridivano",
    "errore": false,
    "fonte": "amazon",
@@ -72077,7 +72163,7 @@
    "campagne": [
     "Offerte di Natale"
    ],
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Teli protettivi per piante",
    "errore": false,
    "fonte": "amazon",
@@ -72102,7 +72188,7 @@
    "campagne": [
     "Offerte di Natale"
    ],
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Infradito",
    "errore": false,
    "fonte": "amazon",
@@ -72217,7 +72303,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Telecomandi",
    "errore": false,
    "fonte": "amazon",
@@ -72586,7 +72672,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Sneaker casual",
    "errore": false,
    "fonte": "amazon",
@@ -72768,7 +72854,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Sneaker casual",
    "errore": false,
    "fonte": "amazon",
@@ -72903,7 +72989,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Sneaker casual",
    "errore": false,
    "fonte": "amazon",
@@ -73054,6 +73140,32 @@
    "trovata": "2026-12-10T23:01:47Z",
    "voto": 4.4
   },
+  "amz-B0CKXYYR9F": {
+   "asin": "B0CKXYYR9F",
+   "campagne": [
+    "Offerte di Natale"
+   ],
+   "canale": "gen",
+   "controllata": "2026-12-17T12:01:20Z",
+   "dettaglio": "Sneaker casual",
+   "errore": false,
+   "fonte": "amazon",
+   "id": "amz-B0CKXYYR9F",
+   "immagine": "https://m.media-amazon.com/images/I/21htmXTv7dL._SL320_.jpg",
+   "lampo": false,
+   "link": "https://www.amazon.it/dp/B0CKXYYR9F?tag=gamin066-21",
+   "minimo": false,
+   "prezzo": 3410,
+   "prezzo_rif": 4509,
+   "recensioni": 7928,
+   "sconto": 24,
+   "sezione": "abbigliamento",
+   "stato": "attiva",
+   "tipo": "Uomo",
+   "titolo": "adidas Uomo Vs Pace 2.0 Shoes, Core Black/Ftwr White/Bronze Strata, 46 EU",
+   "trovata": "2026-12-17T12:01:20Z",
+   "voto": 4.4
+  },
   "amz-B0CKY2TXCV": {
    "asin": "B0CKY2TXCV",
    "campagne": [
@@ -73190,7 +73302,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Finestrini laterali",
    "errore": false,
    "fonte": "amazon",
@@ -73294,7 +73406,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Jeans",
    "errore": false,
    "fonte": "amazon",
@@ -73320,7 +73432,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Jeans",
    "errore": false,
    "fonte": "amazon",
@@ -73346,7 +73458,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Jeans",
    "errore": false,
    "fonte": "amazon",
@@ -73398,7 +73510,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Jeans",
    "errore": false,
    "fonte": "amazon",
@@ -73581,7 +73693,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Collari standard",
    "errore": false,
    "fonte": "amazon",
@@ -73685,7 +73797,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Pile e set per caricabatterie",
    "errore": false,
    "fonte": "amazon",
@@ -73694,10 +73806,10 @@
    "lampo": false,
    "link": "https://www.amazon.it/dp/B0CLS3NBRG?tag=gamin066-21",
    "minimo": false,
-   "prezzo": 2597,
+   "prezzo": 2574,
    "prezzo_rif": 3668,
    "recensioni": 871,
-   "sconto": 29,
+   "sconto": 30,
    "sezione": "tech",
    "stato": "attiva",
    "tipo": "Pile e caricabatterie",
@@ -73893,7 +74005,7 @@
    "campagne": [
     "Offerte di Natale"
    ],
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Giochi",
    "errore": false,
    "fonte": "amazon",
@@ -73919,7 +74031,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Dolcificanti",
    "errore": false,
    "fonte": "amazon",
@@ -74075,7 +74187,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "",
    "errore": false,
    "fonte": "amazon",
@@ -74101,7 +74213,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Guanti da portiere",
    "errore": false,
    "fonte": "amazon",
@@ -74205,7 +74317,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Sneaker casual",
    "errore": false,
    "fonte": "amazon",
@@ -74335,7 +74447,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Bande di resistenza",
    "errore": false,
    "fonte": "amazon",
@@ -74414,7 +74526,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Borracce",
    "errore": false,
    "fonte": "amazon",
@@ -74466,7 +74578,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Borracce",
    "errore": false,
    "fonte": "amazon",
@@ -74518,7 +74630,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Borracce",
    "errore": false,
    "fonte": "amazon",
@@ -74628,7 +74740,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Treppiedi",
    "errore": false,
    "fonte": "amazon",
@@ -74654,7 +74766,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Treppiedi",
    "errore": false,
    "fonte": "amazon",
@@ -74784,7 +74896,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Paracadutismo",
    "errore": false,
    "fonte": "amazon",
@@ -74863,7 +74975,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Cipria",
    "errore": false,
    "fonte": "amazon",
@@ -75072,7 +75184,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Termometri per frigorifero",
    "errore": false,
    "fonte": "amazon",
@@ -75176,7 +75288,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Scarpine primi passi",
    "errore": false,
    "fonte": "amazon",
@@ -75254,7 +75366,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Cuscini da viaggio",
    "errore": false,
    "fonte": "amazon",
@@ -76237,33 +76349,6 @@
    "trovata": "2026-12-17T07:01:34Z",
    "voto": 4.7
   },
-  "amz-B0CXGMCK1V": {
-   "asin": "B0CXGMCK1V",
-   "campagne": [
-    "Offerte di Natale"
-   ],
-   "canale": "gen",
-   "controllata": "2026-12-16T12:00:48Z",
-   "dettaglio": "Sneaker casual",
-   "errore": false,
-   "fonte": "amazon",
-   "id": "amz-B0CXGMCK1V",
-   "immagine": "https://m.media-amazon.com/images/I/21LnDXIbrwL._SL320_.jpg",
-   "lampo": false,
-   "link": "https://www.amazon.it/dp/B0CXGMCK1V?tag=gamin066-21",
-   "minimo": false,
-   "prezzo": 3340,
-   "prezzo_rif": 4593,
-   "recensioni": 9433,
-   "sconto": 27,
-   "sezione": "abbigliamento",
-   "stato": "terminata",
-   "terminata_il": "2026-12-16T12:01:11Z",
-   "tipo": "Donna",
-   "titolo": "adidas Donna VL Court Bold Shoes, Grey Two/off White/Core White, 40 2/3 EU",
-   "trovata": "2026-12-13T09:01:45Z",
-   "voto": 4.5
-  },
   "amz-B0CXGMMJLV": {
    "asin": "B0CXGMMJLV",
    "campagne": [
@@ -76478,7 +76563,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Giochi da impilare",
    "errore": false,
    "fonte": "amazon",
@@ -77050,7 +77135,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Zaini Casual",
    "errore": false,
    "fonte": "amazon",
@@ -77059,10 +77144,10 @@
    "lampo": false,
    "link": "https://www.amazon.it/dp/B0CZLLJBFC?tag=gamin066-21",
    "minimo": false,
-   "prezzo": 1799,
+   "prezzo": 1395,
    "prezzo_rif": 2430,
    "recensioni": 1011,
-   "sconto": 26,
+   "sconto": 43,
    "sezione": "abbigliamento",
    "stato": "attiva",
    "tipo": "Valigie, borse e accessori da viaggio",
@@ -77076,7 +77161,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Zaini Casual",
    "errore": false,
    "fonte": "amazon",
@@ -77334,33 +77419,6 @@
    "tipo": "Donna",
    "titolo": "adidas Donna Essentials Linear Cotton Leggings Tights, Dark Blue/White, L",
    "trovata": "2026-12-15T15:01:45Z",
-   "voto": 4.5
-  },
-  "amz-B0CZPMW5FM": {
-   "asin": "B0CZPMW5FM",
-   "campagne": [
-    "Offerte di Natale"
-   ],
-   "canale": "gen",
-   "controllata": "2026-12-16T12:00:48Z",
-   "dettaglio": "Leggings",
-   "errore": false,
-   "fonte": "amazon",
-   "id": "amz-B0CZPMW5FM",
-   "immagine": "https://m.media-amazon.com/images/I/21lL9k6JPbL._SL320_.jpg",
-   "lampo": false,
-   "link": "https://www.amazon.it/dp/B0CZPMW5FM?tag=gamin066-21",
-   "minimo": false,
-   "prezzo": 1290,
-   "prezzo_rif": 1776,
-   "recensioni": 1329,
-   "sconto": 27,
-   "sezione": "abbigliamento",
-   "stato": "terminata",
-   "terminata_il": "2026-12-16T12:01:11Z",
-   "tipo": "Donna",
-   "titolo": "adidas Donna Essentials Linear Cotton Leggings Tights, Medium Grey Heather/Black, XS",
-   "trovata": "2026-12-16T05:01:26Z",
    "voto": 4.5
   },
   "amz-B0CZPP6DB9": {
@@ -77971,6 +78029,32 @@
    "trovata": "2026-12-16T18:01:30Z",
    "voto": 4.5
   },
+  "amz-B0D2RKJ416": {
+   "asin": "B0D2RKJ416",
+   "campagne": [
+    "Offerte di Natale"
+   ],
+   "canale": "gen",
+   "controllata": "2026-12-17T12:01:20Z",
+   "dettaglio": "T-shirt",
+   "errore": false,
+   "fonte": "amazon",
+   "id": "amz-B0D2RKJ416",
+   "immagine": "https://m.media-amazon.com/images/I/31yRixtQTKL._SL320_.jpg",
+   "lampo": false,
+   "link": "https://www.amazon.it/dp/B0D2RKJ416?tag=gamin066-21",
+   "minimo": false,
+   "prezzo": 1500,
+   "prezzo_rif": 1899,
+   "recensioni": 22159,
+   "sconto": 21,
+   "sezione": "abbigliamento",
+   "stato": "attiva",
+   "tipo": "Uomo",
+   "titolo": "PUMA Ess No. 1 Logo Tee, Magliette Unisex - Adulto, for all Time Red, L",
+   "trovata": "2026-12-17T12:01:20Z",
+   "voto": 4.6
+  },
   "amz-B0D2RLGQL4": {
    "asin": "B0D2RLGQL4",
    "campagne": [
@@ -78185,7 +78269,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Sneaker casual",
    "errore": false,
    "fonte": "amazon",
@@ -78211,7 +78295,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Sneaker casual",
    "errore": false,
    "fonte": "amazon",
@@ -78392,7 +78476,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "",
    "errore": false,
    "fonte": "amazon",
@@ -78418,7 +78502,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "T-shirt",
    "errore": false,
    "fonte": "amazon",
@@ -78436,33 +78520,6 @@
    "tipo": "Donna",
    "titolo": "Levi's The Perfect Tee, T-Shirt Donna, Ananda Floral BW Fil 1, XXS",
    "trovata": "2026-12-16T01:01:14Z",
-   "voto": 4.5
-  },
-  "amz-B0D54LLHQG": {
-   "asin": "B0D54LLHQG",
-   "campagne": [
-    "Offerte di Natale"
-   ],
-   "canale": "gen",
-   "controllata": "2026-12-16T12:00:48Z",
-   "dettaglio": "Sneaker casual",
-   "errore": false,
-   "fonte": "amazon",
-   "id": "amz-B0D54LLHQG",
-   "immagine": "https://m.media-amazon.com/images/I/41g5fWahVML._SL320_.jpg",
-   "lampo": false,
-   "link": "https://www.amazon.it/dp/B0D54LLHQG?tag=gamin066-21",
-   "minimo": false,
-   "prezzo": 6326,
-   "prezzo_rif": 8226,
-   "recensioni": 3953,
-   "sconto": 23,
-   "sezione": "abbigliamento",
-   "stato": "terminata",
-   "terminata_il": "2026-12-16T12:01:11Z",
-   "tipo": "Uomo",
-   "titolo": "Timberland Scarpe da ginnastica da uomo, Davis Square, Wheat, 44,5 EU, frumento, 44.5 EU",
-   "trovata": "2026-12-14T20:01:38Z",
    "voto": 4.5
   },
   "amz-B0D54R8RM3": {
@@ -78523,7 +78580,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Jeans",
    "errore": false,
    "fonte": "amazon",
@@ -78627,7 +78684,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Jeans",
    "errore": false,
    "fonte": "amazon",
@@ -79303,7 +79360,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:01:27Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Stufe elettriche",
    "errore": false,
    "fonte": "amazon",
@@ -79485,7 +79542,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Giacche di pile",
    "errore": false,
    "fonte": "amazon",
@@ -80198,6 +80255,37 @@
    "trovata": "2026-12-12T15:01:33Z",
    "voto": 4.7
   },
+  "amz-B0D8V3QRZH": {
+   "asin": "B0D8V3QRZH",
+   "campagne": [
+    "Offerte di Natale"
+   ],
+   "canale": "gen",
+   "controllata": "2026-12-17T12:01:20Z",
+   "dettaglio": "Pigiami due pezzi",
+   "errore": false,
+   "fonte": "amazon",
+   "id": "amz-B0D8V3QRZH",
+   "immagine": "https://m.media-amazon.com/images/I/31XwtXv2XdL._SL320_.jpg",
+   "lampo": false,
+   "link": "https://www.amazon.it/dp/B0D8V3QRZH?tag=gamin066-21",
+   "minimo": true,
+   "prezzo": 1300,
+   "prezzo_rif": 2914,
+   "recensioni": 1546,
+   "sconto": 55,
+   "sezione": "abbigliamento",
+   "stato": "attiva",
+   "tg": {
+    "foto": true,
+    "grafica": true,
+    "id": 445
+   },
+   "tipo": "Donna",
+   "titolo": "Amazon Essentials Set Pigiama con Camicia a Maniche Lunghe in Cotone e Modal con Colletto con Revers e Pantaloni Lunghi con Elastico in Vita Donna, Silhouette con Contorni Floreali, S",
+   "trovata": "2026-12-17T12:01:20Z",
+   "voto": 4.5
+  },
   "amz-B0D8V744FT": {
    "asin": "B0D8V744FT",
    "campagne": [
@@ -80227,33 +80315,6 @@
    "tipo": "Bambini e ragazzi",
    "titolo": "PUMA Invisible 3p, Calzini Unisex - Bambini e ragazzi, White - New, 23-26",
    "trovata": "2026-12-16T19:01:42Z",
-   "voto": 4.6
-  },
-  "amz-B0D8VRX3J2": {
-   "asin": "B0D8VRX3J2",
-   "campagne": [
-    "Offerte di Natale"
-   ],
-   "canale": "gen",
-   "controllata": "2026-12-16T12:00:48Z",
-   "dettaglio": "Calze",
-   "errore": false,
-   "fonte": "amazon",
-   "id": "amz-B0D8VRX3J2",
-   "immagine": "https://m.media-amazon.com/images/I/21MbIGyXfIL._SL320_.jpg",
-   "lampo": false,
-   "link": "https://www.amazon.it/dp/B0D8VRX3J2?tag=gamin066-21",
-   "minimo": false,
-   "prezzo": 1346,
-   "prezzo_rif": 2128,
-   "recensioni": 3071,
-   "sconto": 37,
-   "sezione": "abbigliamento",
-   "stato": "terminata",
-   "terminata_il": "2026-12-16T12:01:11Z",
-   "tipo": "Bambini e ragazzi",
-   "titolo": "PUMA Invisible 3p, Calzini Unisex - Bambini e ragazzi, Rose Water - New, 35-38",
-   "trovata": "2026-12-15T22:01:45Z",
    "voto": 4.6
   },
   "amz-B0D8VTYF7T": {
@@ -81149,7 +81210,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Sneaker casual",
    "errore": false,
    "fonte": "amazon",
@@ -81435,7 +81496,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Bullet camera",
    "errore": false,
    "fonte": "amazon",
@@ -82255,7 +82316,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Elettronica",
    "errore": false,
    "fonte": "amazon",
@@ -82708,7 +82769,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Orologi da polso",
    "errore": false,
    "fonte": "amazon",
@@ -82926,7 +82987,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Bullet camera",
    "errore": true,
    "fonte": "amazon",
@@ -83272,7 +83333,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Borsoni",
    "errore": false,
    "fonte": "amazon",
@@ -83485,7 +83546,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "T-Shirt",
    "errore": false,
    "fonte": "amazon",
@@ -83588,7 +83649,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "T-Shirt",
    "errore": false,
    "fonte": "amazon",
@@ -84036,7 +84097,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Blocchi appunti e taccuini",
    "errore": false,
    "fonte": "amazon",
@@ -84088,7 +84149,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Berretti in maglia",
    "errore": false,
    "fonte": "amazon",
@@ -84102,7 +84163,8 @@
    "recensioni": 9441,
    "sconto": 21,
    "sezione": "abbigliamento",
-   "stato": "attiva",
+   "stato": "terminata",
+   "terminata_il": "2026-12-17T12:01:08Z",
    "tipo": "Uomo",
    "titolo": "Jack & Jones Jacdna Beanie Noos, Bianco Antico, Taglia Unica",
    "trovata": "2026-12-16T22:01:18Z",
@@ -84254,7 +84316,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Smalti",
    "errore": false,
    "fonte": "amazon",
@@ -84754,7 +84816,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Set di bambole e accessori",
    "errore": false,
    "fonte": "amazon",
@@ -85200,7 +85262,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Boxer",
    "errore": false,
    "fonte": "amazon",
@@ -85271,33 +85333,6 @@
    "titolo": "Scholl Evoflex, Scarpe da Lavoro per Settore Medico Unisex - Adulto, Salvia, 42 EU",
    "trovata": "2026-12-13T03:01:41Z",
    "voto": 4.3
-  },
-  "amz-B0DMPDLV6S": {
-   "asin": "B0DMPDLV6S",
-   "campagne": [
-    "Offerte di Natale"
-   ],
-   "canale": "gen",
-   "controllata": "2026-12-16T12:00:48Z",
-   "dettaglio": "Zoccoli e sabot",
-   "errore": false,
-   "fonte": "amazon",
-   "id": "amz-B0DMPDLV6S",
-   "immagine": "https://m.media-amazon.com/images/I/31o52CtwhQL._SL320_.jpg",
-   "lampo": false,
-   "link": "https://www.amazon.it/dp/B0DMPDLV6S?tag=gamin066-21",
-   "minimo": false,
-   "prezzo": 4680,
-   "prezzo_rif": 5863,
-   "recensioni": 5071,
-   "sconto": 20,
-   "sezione": "abbigliamento",
-   "stato": "terminata",
-   "terminata_il": "2026-12-16T12:01:11Z",
-   "tipo": "Uomo",
-   "titolo": "Scholl Evoflex, Scarpe da Lavoro per Settore Medico Unisex - Adulto, Rosa Pallido, 43 EU",
-   "trovata": "2026-12-11T23:01:44Z",
-   "voto": 4.2
   },
   "amz-B0DMPF9MQP": {
    "asin": "B0DMPF9MQP",
@@ -85487,7 +85522,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Zoccoli e sabot",
    "errore": false,
    "fonte": "amazon",
@@ -85693,7 +85728,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Manubri",
    "errore": false,
    "fonte": "amazon",
@@ -85791,40 +85826,13 @@
    "trovata": "2026-12-16T03:01:19Z",
    "voto": 4.4
   },
-  "amz-B0DNNXPBRY": {
-   "asin": "B0DNNXPBRY",
-   "campagne": [
-    "Offerte di Natale"
-   ],
-   "canale": "gen",
-   "controllata": "2026-12-16T12:00:48Z",
-   "dettaglio": "Jeans",
-   "errore": false,
-   "fonte": "amazon",
-   "id": "amz-B0DNNXPBRY",
-   "immagine": "https://m.media-amazon.com/images/I/41Q1BKnPGbL._SL320_.jpg",
-   "lampo": false,
-   "link": "https://www.amazon.it/dp/B0DNNXPBRY?tag=gamin066-21",
-   "minimo": false,
-   "prezzo": 4514,
-   "prezzo_rif": 6826,
-   "recensioni": 39460,
-   "sconto": 34,
-   "sezione": "abbigliamento",
-   "stato": "terminata",
-   "terminata_il": "2026-12-16T12:01:11Z",
-   "tipo": "Uomo",
-   "titolo": "Levi's 501 Originale Delanore DX, Delanore DX, 31 W/32 L",
-   "trovata": "2026-12-11T14:01:51Z",
-   "voto": 4.4
-  },
   "amz-B0DNNY9NWB": {
    "asin": "B0DNNY9NWB",
    "campagne": [
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Jeans",
    "errore": false,
    "fonte": "amazon",
@@ -86130,33 +86138,6 @@
    "trovata": "2026-12-11T23:01:44Z",
    "voto": 4.4
   },
-  "amz-B0DNR7VJ3D": {
-   "asin": "B0DNR7VJ3D",
-   "campagne": [
-    "Offerte di Natale"
-   ],
-   "canale": "gen",
-   "controllata": "2026-12-16T12:00:48Z",
-   "dettaglio": "Penne a punta porosa",
-   "errore": false,
-   "fonte": "amazon",
-   "id": "amz-B0DNR7VJ3D",
-   "immagine": "https://m.media-amazon.com/images/I/61UsMbc0lnL._SL320_.jpg",
-   "lampo": false,
-   "link": "https://www.amazon.it/dp/B0DNR7VJ3D?tag=gamin066-21",
-   "minimo": false,
-   "prezzo": 1039,
-   "prezzo_rif": 1571,
-   "recensioni": 101,
-   "sconto": 34,
-   "sezione": "oggettistica",
-   "stato": "terminata",
-   "terminata_il": "2026-12-16T12:01:11Z",
-   "tipo": "Penne, matite, scrittura e correzione",
-   "titolo": "STABILO - Fineliner - point 88",
-   "trovata": "2026-12-13T09:01:45Z",
-   "voto": 4.9
-  },
   "amz-B0DNSG9NYZ": {
    "asin": "B0DNSG9NYZ",
    "campagne": [
@@ -86337,33 +86318,6 @@
    "titolo": "Oral-B Testine di Ricambio iO Ultimate Clean, Nere, 10 Ricambi",
    "trovata": "2026-12-11T07:01:31Z",
    "voto": 4.6
-  },
-  "amz-B0DP41VS6Z": {
-   "asin": "B0DP41VS6Z",
-   "campagne": [
-    "Offerte di Natale"
-   ],
-   "canale": "gen",
-   "controllata": "2026-12-16T12:00:48Z",
-   "dettaglio": "Porte",
-   "errore": false,
-   "fonte": "amazon",
-   "id": "amz-B0DP41VS6Z",
-   "immagine": "https://m.media-amazon.com/images/I/41K2uA1XkKL._SL320_.jpg",
-   "lampo": false,
-   "link": "https://www.amazon.it/dp/B0DP41VS6Z?tag=gamin066-21",
-   "minimo": false,
-   "prezzo": 2408,
-   "prezzo_rif": 3362,
-   "recensioni": 317,
-   "sconto": 28,
-   "sezione": "sport",
-   "stato": "terminata",
-   "terminata_il": "2026-12-16T12:01:11Z",
-   "tipo": "Sport",
-   "titolo": "Amazon Basics, Porta da Calcio Pieghevole per Allenamenti in Giardino con Borsa da Trasporto, 1,82m x 1,21m, Verde",
-   "trovata": "2026-12-10T15:22:05Z",
-   "voto": 4.5
   },
   "amz-B0DP474JV6": {
    "asin": "B0DP474JV6",
@@ -86922,7 +86876,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Coprimaterasso",
    "errore": false,
    "fonte": "amazon",
@@ -86936,7 +86890,8 @@
    "recensioni": 488,
    "sconto": 29,
    "sezione": "casa",
-   "stato": "attiva",
+   "stato": "terminata",
+   "terminata_il": "2026-12-17T12:01:08Z",
    "tipo": "Tessili per la casa",
    "titolo": "Amazon Basics Coprimaterasso Impermeabile Piazze Francese, Fascia Elastica Extra Profonda 45 cm, Lavabile e Silenzioso, 140 x 200 cm, Bianco",
    "trovata": "2026-12-16T15:01:36Z",
@@ -87025,7 +86980,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Eau de Toilette",
    "errore": false,
    "fonte": "amazon",
@@ -87624,33 +87579,6 @@
    "trovata": "2026-12-10T19:01:54Z",
    "voto": 4.6
   },
-  "amz-B0DT1F28KW": {
-   "asin": "B0DT1F28KW",
-   "campagne": [
-    "Offerte di Natale"
-   ],
-   "canale": "gen",
-   "controllata": "2026-12-16T12:00:48Z",
-   "dettaglio": "Slip",
-   "errore": false,
-   "fonte": "amazon",
-   "id": "amz-B0DT1F28KW",
-   "immagine": "https://m.media-amazon.com/images/I/419-tC0jn6L._SL320_.jpg",
-   "lampo": false,
-   "link": "https://www.amazon.it/dp/B0DT1F28KW?tag=gamin066-21",
-   "minimo": false,
-   "prezzo": 2409,
-   "prezzo_rif": 3020,
-   "recensioni": 1492,
-   "sconto": 20,
-   "sezione": "abbigliamento",
-   "stato": "terminata",
-   "terminata_il": "2026-12-16T12:01:11Z",
-   "tipo": "Uomo",
-   "titolo": "Tommy Hilfiger 3P Brief DTM Um0Um03471, Breve, Uomo, Giallo (Black/Black/Black White WB), S",
-   "trovata": "2026-12-11T01:01:43Z",
-   "voto": 4.4
-  },
   "amz-B0DT1FVH5R": {
    "asin": "B0DT1FVH5R",
    "campagne": [
@@ -87684,7 +87612,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-16T20:00:44Z",
+   "controllata": "2026-12-17T12:01:20Z",
    "dettaglio": "Cartucce",
    "errore": false,
    "fonte": "amazon",
@@ -87694,15 +87622,14 @@
    "link": "https://www.amazon.it/dp/B0DT482N1H?tag=gamin066-21",
    "minimo": true,
    "prezzo": 2999,
-   "prezzo_rif": 3959,
-   "recensioni": 2127,
-   "sconto": 24,
+   "prezzo_rif": 3816,
+   "recensioni": 2159,
+   "sconto": 21,
    "sezione": "cura-persona",
-   "stato": "terminata",
-   "terminata_il": "2026-12-16T20:01:06Z",
+   "stato": "attiva",
    "tipo": "Rasatura, epilazione e rimozione peli",
    "titolo": "Gillette Lamette Mach 3, 20 Cartucce per Rasoio Barba Uomo, Multicolore",
-   "trovata": "2026-12-11T15:01:39Z",
+   "trovata": "2026-12-17T12:01:20Z",
    "voto": 4.6
   },
   "amz-B0DT8PW155": {
@@ -87833,33 +87760,6 @@
    "titolo": "Squier by Fender Debut Stratocaster HSS Chitarra Elettrica Black",
    "trovata": "2026-12-10T17:01:51Z",
    "voto": 4.5
-  },
-  "amz-B0DTHKHGC3": {
-   "asin": "B0DTHKHGC3",
-   "campagne": [
-    "Offerte di Natale"
-   ],
-   "canale": "gen",
-   "controllata": "2026-12-16T12:00:48Z",
-   "dettaglio": "Strisce velcro",
-   "errore": false,
-   "fonte": "amazon",
-   "id": "amz-B0DTHKHGC3",
-   "immagine": "https://m.media-amazon.com/images/I/417R9qILSUL._SL320_.jpg",
-   "lampo": false,
-   "link": "https://www.amazon.it/dp/B0DTHKHGC3?tag=gamin066-21",
-   "minimo": false,
-   "prezzo": 899,
-   "prezzo_rif": 1126,
-   "recensioni": 2954,
-   "sconto": 20,
-   "sezione": "fai-da-te",
-   "stato": "terminata",
-   "terminata_il": "2026-12-16T12:01:11Z",
-   "tipo": "Ferramenta",
-   "titolo": "Vinabo Hook Loop Autoadesivo 8 m x 20 mm, Nastro a Strappo Adesivo Nero",
-   "trovata": "2026-12-11T01:01:43Z",
-   "voto": 4.3
   },
   "amz-B0DTJ2KXLK": {
    "asin": "B0DTJ2KXLK",
@@ -88049,7 +87949,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Stivali",
    "errore": false,
    "fonte": "amazon",
@@ -88075,7 +87975,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Altoparlanti",
    "errore": false,
    "fonte": "amazon",
@@ -88344,7 +88244,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Borracce",
    "errore": false,
    "fonte": "amazon",
@@ -88582,7 +88482,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Borracce",
    "errore": false,
    "fonte": "amazon",
@@ -89283,7 +89183,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Sveglie",
    "errore": false,
    "fonte": "amazon",
@@ -90592,7 +90492,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Sneaker casual",
    "errore": false,
    "fonte": "amazon",
@@ -90606,7 +90506,8 @@
    "recensioni": 6273,
    "sconto": 21,
    "sezione": "abbigliamento",
-   "stato": "attiva",
+   "stato": "terminata",
+   "terminata_il": "2026-12-17T12:01:08Z",
    "tipo": "Donna",
    "titolo": "adidas Donna BREAKNET Sleek Shoes, Chalk White/Blush Pink/off White, 40 2/3 EU",
    "trovata": "2026-12-13T05:01:38Z",
@@ -91339,6 +91240,32 @@
    "trovata": "2026-12-13T00:01:41Z",
    "voto": 4.4
   },
+  "amz-B0F3371LQ5": {
+   "asin": "B0F3371LQ5",
+   "campagne": [
+    "Offerte di Natale"
+   ],
+   "canale": "gen",
+   "controllata": "2026-12-17T12:01:20Z",
+   "dettaglio": "Scarpe da Basket",
+   "errore": false,
+   "fonte": "amazon",
+   "id": "amz-B0F3371LQ5",
+   "immagine": "https://m.media-amazon.com/images/I/21lwXvI1AZL._SL320_.jpg",
+   "lampo": false,
+   "link": "https://www.amazon.it/dp/B0F3371LQ5?tag=gamin066-21",
+   "minimo": false,
+   "prezzo": 2488,
+   "prezzo_rif": 3127,
+   "recensioni": 343,
+   "sconto": 20,
+   "sezione": "abbigliamento",
+   "stato": "attiva",
+   "tipo": "Bambini e ragazzi",
+   "titolo": "adidas Unisex - Bambini e Ragazzi Hoops Classic Children Shoes, Ftwr White/Ftwr White/Grey Two, 28 EU",
+   "trovata": "2026-12-17T12:01:20Z",
+   "voto": 4.6
+  },
   "amz-B0F337KYZG": {
    "asin": "B0F337KYZG",
    "campagne": [
@@ -91449,7 +91376,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Scarpe da ginnastica",
    "errore": false,
    "fonte": "amazon",
@@ -91974,7 +91901,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Felpe con cappuccio",
    "errore": false,
    "fonte": "amazon",
@@ -92000,7 +91927,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Felpe con cappuccio",
    "errore": false,
    "fonte": "amazon",
@@ -92597,7 +92524,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Cinture",
    "errore": false,
    "fonte": "amazon",
@@ -92966,7 +92893,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "T-Shirt",
    "errore": false,
    "fonte": "amazon",
@@ -93044,7 +92971,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "T-Shirt",
    "errore": false,
    "fonte": "amazon",
@@ -94057,7 +93984,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Canottiere e magliette",
    "errore": false,
    "fonte": "amazon",
@@ -94320,7 +94247,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Bandiere",
    "errore": false,
    "fonte": "amazon",
@@ -94346,7 +94273,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Detersivo per lavastoviglie",
    "errore": false,
    "fonte": "amazon",
@@ -94424,7 +94351,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Piumini da spolvero",
    "errore": false,
    "fonte": "amazon",
@@ -94554,7 +94481,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Bustine",
    "errore": false,
    "fonte": "amazon",
@@ -94668,7 +94595,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Bullet camera",
    "errore": false,
    "fonte": "amazon",
@@ -94886,7 +94813,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Citofoni",
    "errore": false,
    "fonte": "amazon",
@@ -95517,7 +95444,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "eBook Reader",
    "errore": false,
    "fonte": "amazon",
@@ -96832,7 +96759,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Lampadine Wi-Fi",
    "errore": false,
    "fonte": "amazon",
@@ -96989,7 +96916,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Armoniche a bocca",
    "errore": false,
    "fonte": "amazon",
@@ -97015,7 +96942,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Set di bambole e accessori",
    "errore": false,
    "fonte": "amazon",
@@ -97276,7 +97203,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Set regalo",
    "errore": false,
    "fonte": "amazon",
@@ -97356,7 +97283,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "",
    "errore": false,
    "fonte": "amazon",
@@ -97382,7 +97309,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "",
    "errore": false,
    "fonte": "amazon",
@@ -97588,7 +97515,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "",
    "errore": false,
    "fonte": "amazon",
@@ -97613,7 +97540,7 @@
    "campagne": [
     "Offerte di Natale"
    ],
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Taglia patate",
    "errore": false,
    "fonte": "amazon",
@@ -97639,7 +97566,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Calze a pantofola",
    "errore": false,
    "fonte": "amazon",
@@ -97648,10 +97575,10 @@
    "lampo": false,
    "link": "https://www.amazon.it/dp/B0FMX91XM4?tag=gamin066-21",
    "minimo": false,
-   "prezzo": 1091,
+   "prezzo": 969,
    "prezzo_rif": 1785,
    "recensioni": 2493,
-   "sconto": 39,
+   "sconto": 46,
    "sezione": "abbigliamento",
    "stato": "attiva",
    "tipo": "Donna",
@@ -97692,7 +97619,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Wok",
    "errore": false,
    "fonte": "amazon",
@@ -97744,7 +97671,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Padelle universali",
    "errore": false,
    "fonte": "amazon",
@@ -97823,7 +97750,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Padelle universali",
    "errore": false,
    "fonte": "amazon",
@@ -97928,7 +97855,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Federe",
    "errore": false,
    "fonte": "amazon",
@@ -97986,7 +97913,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:01:27Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Federe",
    "errore": false,
    "fonte": "amazon",
@@ -98091,7 +98018,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Cuffie antirumore",
    "errore": false,
    "fonte": "amazon",
@@ -98117,7 +98044,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Mascara",
    "errore": false,
    "fonte": "amazon",
@@ -98143,7 +98070,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Set di costruzioni",
    "errore": false,
    "fonte": "amazon",
@@ -98196,7 +98123,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Assorbenti esterni",
    "errore": false,
    "fonte": "amazon",
@@ -98406,7 +98333,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Federe",
    "errore": false,
    "fonte": "amazon",
@@ -98525,7 +98452,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Morsetti e supporti",
    "errore": false,
    "fonte": "amazon",
@@ -98556,7 +98483,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Smalti",
    "errore": false,
    "fonte": "amazon",
@@ -98582,7 +98509,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Animali interattivi",
    "errore": false,
    "fonte": "amazon",
@@ -98634,7 +98561,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Kit di accessori",
    "errore": false,
    "fonte": "amazon",
@@ -98713,7 +98640,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Felpe senza cappuccio",
    "errore": false,
    "fonte": "amazon",
@@ -98739,7 +98666,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Felpe senza cappuccio",
    "errore": false,
    "fonte": "amazon",
@@ -98844,7 +98771,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Scarpe outdoor multisport",
    "errore": false,
    "fonte": "amazon",
@@ -98870,7 +98797,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Scarpe outdoor multisport",
    "errore": false,
    "fonte": "amazon",
@@ -99032,7 +98959,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Scarpe da corsa su strada",
    "errore": false,
    "fonte": "amazon",
@@ -99084,7 +99011,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Scarpe outdoor multisport",
    "errore": false,
    "fonte": "amazon",
@@ -99109,7 +99036,7 @@
    "campagne": [
     "Offerte di Natale"
    ],
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Spine intelligenti e telecomandate",
    "errore": false,
    "fonte": "amazon",
@@ -99135,7 +99062,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Sneaker casual",
    "errore": false,
    "fonte": "amazon",
@@ -99213,7 +99140,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Borracce per sport",
    "errore": false,
    "fonte": "amazon",
@@ -99239,7 +99166,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Sneaker casual",
    "errore": false,
    "fonte": "amazon",
@@ -99291,7 +99218,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Borracce termiche",
    "errore": false,
    "fonte": "amazon",
@@ -99343,7 +99270,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Sneaker casual",
    "errore": false,
    "fonte": "amazon",
@@ -99473,7 +99400,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Sneaker casual",
    "errore": false,
    "fonte": "amazon",
@@ -99557,7 +99484,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Borracce per sport",
    "errore": false,
    "fonte": "amazon",
@@ -99583,7 +99510,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Borracce termiche",
    "errore": false,
    "fonte": "amazon",
@@ -99636,7 +99563,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Borracce termiche",
    "errore": false,
    "fonte": "amazon",
@@ -99662,7 +99589,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Borracce termiche",
    "errore": false,
    "fonte": "amazon",
@@ -99688,7 +99615,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Borracce per sport",
    "errore": false,
    "fonte": "amazon",
@@ -99824,7 +99751,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Body",
    "errore": false,
    "fonte": "amazon",
@@ -99902,7 +99829,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Vernici e spray",
    "errore": false,
    "fonte": "amazon",
@@ -99948,12 +99875,38 @@
    "trovata": "2026-12-10T14:48:09Z",
    "voto": 4.6
   },
+  "amz-B0FTZD6RM8": {
+   "asin": "B0FTZD6RM8",
+   "campagne": [
+    "Offerte di Natale"
+   ],
+   "canale": "gen",
+   "controllata": "2026-12-17T12:01:20Z",
+   "dettaglio": "Thermos per bibite",
+   "errore": false,
+   "fonte": "amazon",
+   "id": "amz-B0FTZD6RM8",
+   "immagine": "https://m.media-amazon.com/images/I/21JfDHz70TL._SL320_.jpg",
+   "lampo": false,
+   "link": "https://www.amazon.it/dp/B0FTZD6RM8?tag=gamin066-21",
+   "minimo": false,
+   "prezzo": 2583,
+   "prezzo_rif": 3338,
+   "recensioni": 3602,
+   "sconto": 23,
+   "sezione": "casa",
+   "stato": "attiva",
+   "tipo": "Contenitori e barattoli",
+   "titolo": "Stanley 1913 Quencher Borraccia Con Cannuccia 0.59L- Hot Coral",
+   "trovata": "2026-12-17T12:01:20Z",
+   "voto": 4.4
+  },
   "amz-B0FVDCLB6M": {
    "asin": "B0FVDCLB6M",
    "campagne": [
     "Offerte di Natale"
    ],
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Contenitori per lettiere e cassette igieniche",
    "errore": false,
    "fonte": "amazon",
@@ -100031,7 +99984,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Lucidalabbra",
    "errore": false,
    "fonte": "amazon",
@@ -100166,7 +100119,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Bikini e Slip",
    "errore": false,
    "fonte": "amazon",
@@ -100192,7 +100145,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Lingerie & Intimo",
    "errore": false,
    "fonte": "amazon",
@@ -100244,7 +100197,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Bikini e Slip",
    "errore": false,
    "fonte": "amazon",
@@ -100270,7 +100223,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Lingerie & Intimo",
    "errore": false,
    "fonte": "amazon",
@@ -100296,7 +100249,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Bikini e Slip",
    "errore": false,
    "fonte": "amazon",
@@ -100327,7 +100280,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Lingerie & Intimo",
    "errore": false,
    "fonte": "amazon",
@@ -100353,7 +100306,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Lingerie & Intimo",
    "errore": false,
    "fonte": "amazon",
@@ -100860,7 +100813,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Scarpe da corsa su strada",
    "errore": false,
    "fonte": "amazon",
@@ -101183,7 +101136,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Orologi da polso",
    "errore": false,
    "fonte": "amazon",
@@ -101627,7 +101580,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Maschere",
    "errore": false,
    "fonte": "amazon",
@@ -101783,7 +101736,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Bullet camera",
    "errore": false,
    "fonte": "amazon",
@@ -101913,7 +101866,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Bullet camera",
    "errore": false,
    "fonte": "amazon",
@@ -102203,7 +102156,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Zoccoli e sabot",
    "errore": false,
    "fonte": "amazon",
@@ -102334,33 +102287,6 @@
    "trovata": "2026-12-12T23:01:36Z",
    "voto": 4.3
   },
-  "amz-B0G354X53L": {
-   "asin": "B0G354X53L",
-   "campagne": [
-    "Offerte di Natale"
-   ],
-   "canale": "gen",
-   "controllata": "2026-12-16T12:00:48Z",
-   "dettaglio": "Jeans",
-   "errore": false,
-   "fonte": "amazon",
-   "id": "amz-B0G354X53L",
-   "immagine": "https://m.media-amazon.com/images/I/31nwTe8w-pL._SL320_.jpg",
-   "lampo": false,
-   "link": "https://www.amazon.it/dp/B0G354X53L?tag=gamin066-21",
-   "minimo": false,
-   "prezzo": 3548,
-   "prezzo_rif": 6448,
-   "recensioni": 1659,
-   "sconto": 45,
-   "sezione": "abbigliamento",
-   "stato": "terminata",
-   "terminata_il": "2026-12-16T12:01:11Z",
-   "tipo": "Donna",
-   "titolo": "501 Jeans da Donna Time Take",
-   "trovata": "2026-12-12T02:01:53Z",
-   "voto": 4.2
-  },
   "amz-B0G35BK64K": {
    "asin": "B0G35BK64K",
    "campagne": [
@@ -102399,7 +102325,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Jeans",
    "errore": false,
    "fonte": "amazon",
@@ -102425,7 +102351,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Jeans",
    "errore": false,
    "fonte": "amazon",
@@ -102508,7 +102434,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Pannolini usa e getta",
    "errore": false,
    "fonte": "amazon",
@@ -102664,7 +102590,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Diari per appuntamenti e agende",
    "errore": false,
    "fonte": "amazon",
@@ -103244,7 +103170,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Valigie",
    "errore": false,
    "fonte": "amazon",
@@ -103685,7 +103611,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Spazzolini rotanti",
    "errore": false,
    "fonte": "amazon",
@@ -103820,7 +103746,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Sneaker casual",
    "errore": false,
    "fonte": "amazon",
@@ -103872,7 +103798,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Filtri, supporti e soffioni doccia",
    "errore": false,
    "fonte": "amazon",
@@ -103950,7 +103876,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Altoparlanti",
    "errore": false,
    "fonte": "amazon",
@@ -104266,7 +104192,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Activity tracker",
    "errore": false,
    "fonte": "amazon",
@@ -104318,7 +104244,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "T-shirt",
    "errore": false,
    "fonte": "amazon",
@@ -104336,38 +104262,6 @@
    "tipo": "Donna",
    "titolo": "Levi's LSE The Perfect Tee Donna, LSE The Perfect Tee LSE_Garment Dye Mineral Black, LW/LL",
    "trovata": "2026-12-11T22:01:37Z",
-   "voto": 4.5
-  },
-  "amz-B0GJ692K85": {
-   "asin": "B0GJ692K85",
-   "campagne": [
-    "Offerte di Natale"
-   ],
-   "canale": "gen",
-   "controllata": "2026-12-16T12:00:48Z",
-   "dettaglio": "T-shirt",
-   "errore": false,
-   "fonte": "amazon",
-   "id": "amz-B0GJ692K85",
-   "immagine": "https://m.media-amazon.com/images/I/317LyGPI-gL._SL320_.jpg",
-   "lampo": false,
-   "link": "https://www.amazon.it/dp/B0GJ692K85?tag=gamin066-21",
-   "minimo": true,
-   "prezzo": 1101,
-   "prezzo_rif": 2140,
-   "recensioni": 23801,
-   "sconto": 49,
-   "sezione": "abbigliamento",
-   "stato": "terminata",
-   "terminata_il": "2026-12-16T12:01:11Z",
-   "tg": {
-    "foto": true,
-    "grafica": true,
-    "id": 160
-   },
-   "tipo": "Donna",
-   "titolo": "Levi's LSE The Perfect Tee Donna, LSE The Perfect Tee Navy Blazer, XLW/XLL",
-   "trovata": "2026-12-12T18:01:30Z",
    "voto": 4.5
   },
   "amz-B0GJ6G4P57": {
@@ -104408,7 +104302,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Accendisigari",
    "errore": false,
    "fonte": "amazon",
@@ -104460,7 +104354,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Set olio e aceto",
    "errore": false,
    "fonte": "amazon",
@@ -104797,7 +104691,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Testine di ricambio per spazzolini",
    "errore": false,
    "fonte": "amazon",
@@ -104823,7 +104717,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Carta per fotocopiatrice e multiuso",
    "errore": false,
    "fonte": "amazon",
@@ -104893,33 +104787,6 @@
    "tipo": "Carta, blocchi e quaderni",
    "titolo": "m-office Carta A3 90g, 200 Fogli, Multiuso per Stampanti Laser e Inkjet",
    "trovata": "2026-12-16T14:01:19Z",
-   "voto": 4.1
-  },
-  "amz-B0GNZ9RYS7": {
-   "asin": "B0GNZ9RYS7",
-   "campagne": [
-    "Offerte di Natale"
-   ],
-   "canale": "gen",
-   "controllata": "2026-12-16T12:00:48Z",
-   "dettaglio": "Carta per fotocopiatrice e multiuso",
-   "errore": false,
-   "fonte": "amazon",
-   "id": "amz-B0GNZ9RYS7",
-   "immagine": "https://m.media-amazon.com/images/I/41jj1ZlwEbL._SL320_.jpg",
-   "lampo": false,
-   "link": "https://www.amazon.it/dp/B0GNZ9RYS7?tag=gamin066-21",
-   "minimo": false,
-   "prezzo": 916,
-   "prezzo_rif": 1207,
-   "recensioni": 306,
-   "sconto": 24,
-   "sezione": "oggettistica",
-   "stato": "terminata",
-   "terminata_il": "2026-12-16T12:01:11Z",
-   "tipo": "Carta, blocchi e quaderni",
-   "titolo": "m-office Carta A3 90g, 100 Fogli, Multiuso per Stampanti Laser e Inkjet",
-   "trovata": "2026-12-15T22:01:45Z",
    "voto": 4.1
   },
   "amz-B0GNZD636F": {
@@ -105006,7 +104873,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Carta per fotocopiatrice e multiuso",
    "errore": false,
    "fonte": "amazon",
@@ -105161,7 +105028,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Candele in vasetto",
    "errore": false,
    "fonte": "amazon",
@@ -105379,7 +105246,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Testine di ricambio per spazzolini",
    "errore": false,
    "fonte": "amazon",
@@ -105515,7 +105382,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:01:27Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Activity tracker",
    "errore": false,
    "fonte": "amazon",
@@ -106060,7 +105927,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Detersivi liquidi",
    "errore": false,
    "fonte": "amazon",
@@ -106086,7 +105953,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Collari standard",
    "errore": false,
    "fonte": "amazon",
@@ -106361,7 +106228,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Shampoo",
    "errore": false,
    "fonte": "amazon",
@@ -106413,7 +106280,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Bagaglio a mano",
    "errore": false,
    "fonte": "amazon",
@@ -106541,6 +106408,32 @@
    "titolo": "Subsonic - Tappetino per Mouse XXL Assassin's Creed - Black Flag",
    "trovata": "2026-12-12T11:01:39Z",
    "voto": 4.7
+  },
+  "amz-B0GXWQP3RG": {
+   "asin": "B0GXWQP3RG",
+   "campagne": [
+    "Offerte di Natale"
+   ],
+   "canale": "gen",
+   "controllata": "2026-12-17T12:01:20Z",
+   "dettaglio": "Aspirapolvere",
+   "errore": false,
+   "fonte": "amazon",
+   "id": "amz-B0GXWQP3RG",
+   "immagine": "https://m.media-amazon.com/images/I/31FEH34CrtL._SL320_.jpg",
+   "lampo": false,
+   "link": "https://www.amazon.it/dp/B0GXWQP3RG?tag=gamin066-21",
+   "minimo": true,
+   "prezzo": 49900,
+   "prezzo_rif": 67832,
+   "recensioni": 4073,
+   "sconto": 26,
+   "sezione": "auto-moto",
+   "stato": "attiva",
+   "tipo": "Cura auto e moto",
+   "titolo": "iRobot Roomba® Max 775 Combo robot aspirapolvere lavapavimenti, bianco",
+   "trovata": "2026-12-17T12:01:20Z",
+   "voto": 4.3
   },
   "amz-B0GXZQDZQB": {
    "asin": "B0GXZQDZQB",
@@ -106758,7 +106651,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Calendari da muro",
    "errore": false,
    "fonte": "amazon",
@@ -107603,7 +107496,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Caschi a 360°",
    "errore": false,
    "fonte": "amazon",
@@ -107629,7 +107522,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Caschi a 360°",
    "errore": false,
    "fonte": "amazon",
@@ -108047,7 +107940,7 @@
     "Offerte di Natale"
    ],
    "canale": "gen",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Cuffie On-Ear",
    "errore": false,
    "fonte": "amazon",
@@ -108494,7 +108387,7 @@
     "Offerte di Natale"
    ],
    "canale": "hp",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Scuola",
    "errore": false,
    "fonte": "amazon",
@@ -108804,7 +108697,7 @@
     "Offerte di Natale"
    ],
    "canale": "hp",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "",
    "errore": false,
    "fonte": "amazon",
@@ -109032,7 +108925,7 @@
     "Offerte di Natale"
    ],
    "canale": "hp",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Coordinati invernali",
    "errore": false,
    "fonte": "amazon",
@@ -109055,38 +108948,6 @@
    "tipo": "Bambini e ragazzi",
    "titolo": "Cinereplicas Harry Potter - Set di guanti e berretto per bambini Tassorosso - Licenza ufficiale",
    "trovata": "2026-12-11T04:01:34Z",
-   "voto": 4.6
-  },
-  "hpa-B0773MMKK6": {
-   "asin": "B0773MMKK6",
-   "campagne": [
-    "Offerte di Natale"
-   ],
-   "canale": "hp",
-   "controllata": "2026-12-16T12:00:48Z",
-   "dettaglio": "Coordinati invernali",
-   "errore": false,
-   "fonte": "amazon",
-   "id": "hpa-B0773MMKK6",
-   "immagine": "https://m.media-amazon.com/images/I/41vvFPVWW7L._SL320_.jpg",
-   "lampo": false,
-   "link": "https://www.amazon.it/dp/B0773MMKK6?tag=gamin066-21",
-   "minimo": true,
-   "prezzo": 1934,
-   "prezzo_rif": 2271,
-   "recensioni": 905,
-   "sconto": 15,
-   "sezione": "abbigliamento",
-   "stato": "terminata",
-   "terminata_il": "2026-12-16T12:01:11Z",
-   "tg": {
-    "foto": true,
-    "grafica": true,
-    "id": 153
-   },
-   "tipo": "Bambini e ragazzi",
-   "titolo": "Cinereplicas Harry Potter - Set di guanti e berretto per bambini Corvonero - Licenza ufficiale",
-   "trovata": "2026-12-15T01:01:37Z",
    "voto": 4.6
   },
   "hpa-B077T9MXWJ": {
@@ -109121,7 +108982,7 @@
     "Offerte di Natale"
    ],
    "canale": "hp",
-   "controllata": "2026-12-17T05:01:33Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Tumbler",
    "errore": false,
    "fonte": "amazon",
@@ -109276,7 +109137,7 @@
     "Offerte di Natale"
    ],
    "canale": "hp",
-   "controllata": "2026-12-16T15:00:46Z",
+   "controllata": "2026-12-17T12:01:29Z",
    "dettaglio": "Buste",
    "errore": false,
    "fonte": "amazon",
@@ -109286,20 +109147,19 @@
    "link": "https://www.amazon.it/dp/B07B2DD8TH?tag=gamin066-21",
    "minimo": false,
    "prezzo": 899,
-   "prezzo_rif": 1065,
+   "prezzo_rif": 1060,
    "recensioni": 9641,
-   "sconto": 16,
+   "sconto": 15,
    "sezione": "oggettistica",
-   "stato": "terminata",
-   "terminata_il": "2026-12-16T15:01:16Z",
+   "stato": "attiva",
    "tg": {
     "foto": true,
     "grafica": true,
-    "id": 182
+    "id": 222
    },
    "tipo": "Buste e materiali per spedizioni",
    "titolo": "Set di Cartoleria Lettera di Ammissione Hogwarts Set di Scrittura Ufficiale Harry Potter, 10 Buste, 20 Fogli di Carta, & 10 Adesivi Sigillo di Cera",
-   "trovata": "2026-12-16T08:01:17Z",
+   "trovata": "2026-12-17T12:01:29Z",
    "voto": 4.6
   },
   "hpa-B07B2Y1DZ6": {
@@ -109717,6 +109577,37 @@
    "titolo": "Wizarding World of Harry Potter Professor McGonagall Primo Anno Statuetta, Resina, Altezza 25 cm",
    "trovata": "2026-12-10T15:19:12Z",
    "voto": 4.6
+  },
+  "hpa-B07V5BTD6G": {
+   "asin": "B07V5BTD6G",
+   "campagne": [
+    "Offerte di Natale"
+   ],
+   "canale": "hp",
+   "controllata": "2026-12-17T12:01:29Z",
+   "dettaglio": "Giochi di società",
+   "errore": false,
+   "fonte": "amazon",
+   "id": "hpa-B07V5BTD6G",
+   "immagine": "https://m.media-amazon.com/images/I/41b0A9s2mEL._SL320_.jpg",
+   "lampo": false,
+   "link": "https://www.amazon.it/dp/B07V5BTD6G?tag=gamin066-21",
+   "minimo": false,
+   "prezzo": 1153,
+   "prezzo_rif": 1389,
+   "recensioni": 1267,
+   "sconto": 17,
+   "sezione": "giochi-bambini",
+   "stato": "attiva",
+   "tg": {
+    "foto": true,
+    "grafica": true,
+    "id": 223
+   },
+   "tipo": "Giochi da tavola, di società e accessori",
+   "titolo": "Funko Harry Potter 101 Set di Espansione Funkoverse, 2 Personaggi, Gioco da Tavolo, Multicolore, 43497",
+   "trovata": "2026-12-17T12:01:29Z",
+   "voto": 4.5
   },
   "hpa-B07VDPWPLQ": {
    "asin": "B07VDPWPLQ",
@@ -110147,33 +110038,6 @@
    "titolo": "Warner Bros Hogwarts Legacy - XBox One",
    "trovata": "2026-12-10T15:19:12Z",
    "voto": 4.8
-  },
-  "hpa-B08KJRJDBQ": {
-   "asin": "B08KJRJDBQ",
-   "campagne": [
-    "Offerte di Natale"
-   ],
-   "canale": "hp",
-   "controllata": "2026-12-16T12:00:48Z",
-   "dettaglio": "Mascherine in tessuto",
-   "errore": false,
-   "fonte": "amazon",
-   "id": "hpa-B08KJRJDBQ",
-   "immagine": "https://m.media-amazon.com/images/I/31KHG71eMXL._SL320_.jpg",
-   "lampo": false,
-   "link": "https://www.amazon.it/dp/B08KJRJDBQ?tag=gamin066-21",
-   "minimo": false,
-   "prezzo": 599,
-   "prezzo_rif": 724,
-   "recensioni": 75,
-   "sconto": 17,
-   "sezione": "cura-persona",
-   "stato": "terminata",
-   "terminata_il": "2026-12-16T12:01:11Z",
-   "tipo": "Prodotti e apparecchiature mediche",
-   "titolo": "HARRY POTTER ACHAPOMMS002_A - Masque, 1 unità, colore: Bordeaux, confezione da 1, bordeaux",
-   "trovata": "2026-12-14T18:01:50Z",
-   "voto": 4.3
   },
   "hpa-B08KV8KKTV": {
    "asin": "B08KV8KKTV",
@@ -111244,7 +111108,7 @@
     "Offerte di Natale"
    ],
    "canale": "hp",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Spille e fermagli",
    "errore": false,
    "fonte": "amazon",
@@ -111395,7 +111259,7 @@
     "Offerte di Natale"
    ],
    "canale": "hp",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Portafogli",
    "errore": false,
    "fonte": "amazon",
@@ -111627,6 +111491,32 @@
    "titolo": "L'eredità di Hogwarts",
    "trovata": "2026-12-16T17:01:38Z",
    "voto": 4.6
+  },
+  "hpa-B0BSR97XYQ": {
+   "asin": "B0BSR97XYQ",
+   "campagne": [
+    "Offerte di Natale"
+   ],
+   "canale": "hp",
+   "controllata": "2026-12-17T12:01:29Z",
+   "dettaglio": "Personaggi d'azione",
+   "errore": false,
+   "fonte": "amazon",
+   "id": "hpa-B0BSR97XYQ",
+   "immagine": "https://m.media-amazon.com/images/I/31rzEdR-8eL._SL320_.jpg",
+   "lampo": false,
+   "link": "https://www.amazon.it/dp/B0BSR97XYQ?tag=gamin066-21",
+   "minimo": false,
+   "prezzo": 1339,
+   "prezzo_rif": 1585,
+   "recensioni": 787,
+   "sconto": 16,
+   "sezione": "giochi-bambini",
+   "stato": "attiva",
+   "tipo": "Personaggi giocattolo",
+   "titolo": "Schleich HARRY POTTER | Fiorenzo 13986 | 5 x 12 x 12 cm",
+   "trovata": "2026-12-17T12:01:29Z",
+   "voto": 4.7
   },
   "hpa-B0BSR9BFW8": {
    "asin": "B0BSR9BFW8",
@@ -112201,7 +112091,7 @@
     "Offerte di Natale"
    ],
    "canale": "hp",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Pigiami due pezzi",
    "errore": false,
    "fonte": "amazon",
@@ -112539,7 +112429,7 @@
     "Offerte di Natale"
    ],
    "canale": "hp",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Giochi da schiacciare",
    "errore": false,
    "fonte": "amazon",
@@ -112968,7 +112858,7 @@
     "Offerte di Natale"
    ],
    "canale": "hp",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Tazze e tazzine da caffè",
    "errore": false,
    "fonte": "amazon",
@@ -113082,7 +112972,7 @@
     "Offerte di Natale"
    ],
    "canale": "hp",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Cappellini da baseball",
    "errore": false,
    "fonte": "amazon",
@@ -113949,7 +113839,7 @@
     "Offerte di Natale"
    ],
    "canale": "hp",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Abbigliamento",
    "errore": false,
    "fonte": "amazon",
@@ -114157,7 +114047,7 @@
     "Offerte di Natale"
    ],
    "canale": "hp",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Formine per biscotti",
    "errore": false,
    "fonte": "amazon",
@@ -114245,7 +114135,7 @@
     "Offerte di Natale"
    ],
    "canale": "hp",
-   "controllata": "2026-12-17T05:00:48Z",
+   "controllata": "2026-12-17T12:00:47Z",
    "dettaglio": "Portapenne",
    "errore": false,
    "fonte": "amazon",
@@ -114259,7 +114149,8 @@
    "recensioni": 126,
    "sconto": 18,
    "sezione": "oggettistica",
-   "stato": "attiva",
+   "stato": "terminata",
+   "terminata_il": "2026-12-17T12:01:08Z",
    "tg": {
     "foto": true,
     "grafica": true,
@@ -114498,10 +114389,12 @@
  ],
  "visti": {
   "B0002ZW5UQ": "2026-12-17T03:01:15Z",
+  "B0007Y09VO": "2026-12-17T12:01:20Z",
   "B0009IQZH0": "2026-12-17T06:01:24Z",
   "B000XJ3Z8M": "2026-12-17T05:01:27Z",
   "B0030KN2Q6": "2026-12-17T11:01:26Z",
   "B0044D67E2": "2026-12-17T06:01:24Z",
+  "B005A3XA4A": "2026-12-17T12:01:20Z",
   "B006XE8DEC": "2026-12-17T05:01:27Z",
   "B007ISYHQ0": "2026-12-17T11:01:26Z",
   "B008V46GSC": "2026-12-17T10:01:41Z",
@@ -114511,12 +114404,12 @@
   "B00C23H1O6": "2026-12-17T07:01:34Z",
   "B00C23NXCU": "2026-12-17T08:01:25Z",
   "B00C7T8XRY": "2026-12-17T04:01:17Z",
-  "B00FSDNUXI": "2026-12-17T00:01:17Z",
   "B00G74AO7C": "2026-12-17T10:01:41Z",
   "B00GEECP9U": "2026-12-17T07:01:34Z",
   "B00INUHJPS": "2026-12-17T06:01:24Z",
   "B00YJ6NLQG": "2026-12-17T06:01:24Z",
   "B013JSV8OG": "2026-12-17T03:01:15Z",
+  "B0140JKN2G": "2026-12-17T12:01:20Z",
   "B014I8SX4Y": "2026-12-17T05:01:27Z",
   "B016IL75S4": "2026-12-17T06:01:24Z",
   "B01BGY6GPG": "2026-12-17T09:01:34Z",
@@ -114529,13 +114422,10 @@
   "B01M4HH8IT": "2026-12-17T05:01:27Z",
   "B01M7YY7OO": "2026-12-17T04:01:17Z",
   "B01MSHA4ZS": "2026-12-17T05:01:27Z",
-  "B01MSHBG9A": "2026-12-17T00:01:17Z",
   "B06XNL9KQJ": "2026-12-17T05:01:27Z",
-  "B06XNL9QQC": "2026-12-17T00:01:17Z",
   "B06XNLDBFW": "2026-12-17T04:01:17Z",
   "B06XNLFYDC": "2026-12-17T03:01:15Z",
   "B06Y2D2XVW": "2026-12-17T04:01:17Z",
-  "B071JF8KV7": "2026-12-17T00:01:17Z",
   "B075NLMCB2": "2026-12-17T10:01:41Z",
   "B07643PFT7": "2026-12-17T01:01:27Z",
   "B077115N5R": "2026-12-17T09:01:34Z",
@@ -114560,7 +114450,6 @@
   "B07JPWXWKW": "2026-12-17T04:01:17Z",
   "B07JPWXYBC": "2026-12-17T10:01:41Z",
   "B07JQBGVJ3": "2026-12-17T06:01:24Z",
-  "B07JXZQXGP": "2026-12-17T00:01:17Z",
   "B07NJSHNF2": "2026-12-17T11:01:26Z",
   "B07P5YPFYV": "2026-12-17T04:01:17Z",
   "B07R8GYP55": "2026-12-17T10:01:41Z",
@@ -114571,6 +114460,8 @@
   "B07XKTRK62": "2026-12-17T09:01:34Z",
   "B07XS7S4SZ": "2026-12-17T06:01:24Z",
   "B07YCN2ST9": "2026-12-17T10:01:41Z",
+  "B07YCPHLX8": "2026-12-17T12:01:20Z",
+  "B0813WYH7J": "2026-12-17T12:01:20Z",
   "B0815HNVK7": "2026-12-17T05:01:27Z",
   "B083HCXXQ6": "2026-12-17T10:01:41Z",
   "B084QYKJ22": "2026-12-17T05:01:27Z",
@@ -114587,7 +114478,7 @@
   "B08MWD5T48": "2026-12-17T08:01:25Z",
   "B08N15VV3J": "2026-12-17T05:01:27Z",
   "B08NC53XRQ": "2026-12-17T11:01:26Z",
-  "B08QNTY1TM": "2026-12-17T00:01:17Z",
+  "B08T7JBWS5": "2026-12-17T12:01:20Z",
   "B08T7P1HRX": "2026-12-17T07:01:34Z",
   "B08T7QSF9X": "2026-12-17T11:01:26Z",
   "B08XQY5YS4": "2026-12-17T07:01:34Z",
@@ -114599,10 +114490,13 @@
   "B096HFT95J": "2026-12-17T03:01:15Z",
   "B09B2VLDBP": "2026-12-17T11:01:26Z",
   "B09DFDPV7D": "2026-12-17T06:01:24Z",
+  "B09HZGBQ17": "2026-12-17T12:01:20Z",
   "B09QJHSQ1W": "2026-12-17T04:01:17Z",
+  "B09TCJXXTM": "2026-12-17T12:01:20Z",
   "B09XJ7QP2K": "2026-12-17T09:01:34Z",
   "B0B3M2FPKJ": "2026-12-17T10:01:41Z",
   "B0B42GSZGZ": "2026-12-17T04:01:17Z",
+  "B0B4NK1VH4": "2026-12-17T12:01:20Z",
   "B0B6GNW5X8": "2026-12-17T10:01:41Z",
   "B0B7MMYBFR": "2026-12-17T05:01:27Z",
   "B0BB3H1DM1": "2026-12-17T01:01:27Z",
@@ -114633,6 +114527,7 @@
   "B0CK4DNGXC": "2026-12-17T10:01:41Z",
   "B0CK4HK8JV": "2026-12-17T07:01:34Z",
   "B0CKJB4PLR": "2026-12-17T06:01:24Z",
+  "B0CKXYYR9F": "2026-12-17T12:01:20Z",
   "B0CL2V3NHK": "2026-12-17T11:01:26Z",
   "B0CNK29WH9": "2026-12-17T02:01:29Z",
   "B0CPYFQ1KR": "2026-12-17T11:01:26Z",
@@ -114642,12 +114537,14 @@
   "B0CX95S55W": "2026-12-17T04:01:17Z",
   "B0CX97B418": "2026-12-17T07:01:34Z",
   "B0CZPMKFDD": "2026-12-17T04:01:17Z",
+  "B0D2RKJ416": "2026-12-17T12:01:20Z",
   "B0D47QZC6S": "2026-12-17T03:01:15Z",
   "B0D47X8TKR": "2026-12-17T03:01:15Z",
   "B0D5HQCPGG": "2026-12-17T06:01:24Z",
   "B0D6MZL2XW": "2026-12-17T05:01:27Z",
   "B0D6RDBRY2": "2026-12-17T04:01:17Z",
   "B0D8FR9DMR": "2026-12-17T06:01:24Z",
+  "B0D8V3QRZH": "2026-12-17T12:01:20Z",
   "B0DBZD14S6": "2026-12-17T04:01:17Z",
   "B0DG2RLQFX": "2026-12-17T03:01:15Z",
   "B0DG2SYGF3": "2026-12-17T04:01:17Z",
@@ -114662,12 +114559,14 @@
   "B0DPD8DJJ7": "2026-12-17T07:01:34Z",
   "B0DPDKHCCR": "2026-12-17T10:01:41Z",
   "B0DSGNQG6Y": "2026-12-17T06:01:24Z",
+  "B0DT482N1H": "2026-12-17T12:01:20Z",
   "B0DTPZSDB9": "2026-12-17T08:01:25Z",
   "B0DVGXXY5P": "2026-12-17T08:01:25Z",
   "B0DZ8Q47KW": "2026-12-17T11:01:26Z",
   "B0F1D2FPZ8": "2026-12-17T01:01:27Z",
   "B0F2J5LS2Y": "2026-12-17T10:01:41Z",
   "B0F2MRDDJ2": "2026-12-17T02:01:29Z",
+  "B0F3371LQ5": "2026-12-17T12:01:20Z",
   "B0F39Z299V": "2026-12-17T06:01:24Z",
   "B0F3BG7BPZ": "2026-12-17T04:01:17Z",
   "B0F3JHVVQS": "2026-12-17T07:01:34Z",
@@ -114680,9 +114579,9 @@
   "B0FNRGDFTQ": "2026-12-17T09:01:34Z",
   "B0FPM2TD68": "2026-12-17T05:01:27Z",
   "B0FQJYLQLJ": "2026-12-17T09:01:34Z",
+  "B0FTZD6RM8": "2026-12-17T12:01:20Z",
   "B0FVXH2XT4": "2026-12-17T03:01:15Z",
   "B0FW8JVHNB": "2026-12-17T06:01:24Z",
-  "B0FWD9RGND": "2026-12-17T00:01:17Z",
   "B0FXMWM4P1": "2026-12-17T06:01:24Z",
   "B0FZPNZ95K": "2026-12-17T10:01:41Z",
   "B0G2L34Q4F": "2026-12-17T10:01:41Z",
@@ -114699,26 +114598,28 @@
   "B0GRJW8MM3": "2026-12-17T05:01:27Z",
   "B0GRJYWVTK": "2026-12-17T10:01:41Z",
   "B0GRK1JNHJ": "2026-12-17T06:01:24Z",
-  "B0GRK1N94H": "2026-12-17T00:01:17Z",
   "B0GRK2K4PZ": "2026-12-17T08:01:25Z",
   "B0GRK8F9GF": "2026-12-17T10:01:41Z",
-  "B0GRK9MVHN": "2026-12-17T00:01:17Z",
   "B0GRKBVZNQ": "2026-12-17T07:01:34Z",
   "B0GRKCPG8T": "2026-12-17T09:01:34Z",
   "B0GRKF76T9": "2026-12-17T11:01:26Z",
   "B0GRKGYQ1R": "2026-12-17T07:01:34Z",
   "B0GTWWVQHJ": "2026-12-17T11:01:26Z",
   "B0GX23C9BV": "2026-12-17T01:01:27Z",
+  "B0GXWQP3RG": "2026-12-17T12:01:20Z",
   "B0GXZV6PPZ": "2026-12-17T10:01:41Z",
   "B0GXZX6BX4": "2026-12-17T09:01:34Z",
   "B0GZ3T5SM8": "2026-12-17T07:01:34Z",
   "B0H95FDY39": "2026-12-17T07:01:34Z",
   "B0HBRH1F9G": "2026-12-17T06:01:24Z",
   "hp:B078YGL8XB": "2026-12-17T05:01:33Z",
+  "hp:B07B2DD8TH": "2026-12-17T12:01:29Z",
+  "hp:B07V5BTD6G": "2026-12-17T12:01:29Z",
   "hp:B091JF9WT4": "2026-12-17T08:01:34Z",
   "hp:B09PRH91R1": "2026-12-17T01:01:31Z",
   "hp:B09RSJY7SY": "2026-12-17T09:01:43Z",
   "hp:B0B12KDFPQ": "2026-12-17T09:01:43Z",
+  "hp:B0BSR97XYQ": "2026-12-17T12:01:29Z",
   "hp:B0BSR9BFW8": "2026-12-17T09:01:43Z",
   "hp:B0D4WCLYHK": "2026-12-17T01:01:31Z",
   "hp:B0F4XV4F6L": "2026-12-17T02:01:33Z"
